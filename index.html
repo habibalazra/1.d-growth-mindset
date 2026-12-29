@@ -781,6 +781,101 @@
       margin-top: 6px;
     }
 
+    /* Studi Kasus: Cerita & Tanya-Jawab Editorial */
+    .case-subband {
+      margin-top: 52px;
+      padding-top: 44px;
+      border-top: 1px solid var(--border);
+    }
+
+    .case-subband-head {
+      margin-bottom: 24px;
+    }
+
+    .case-subband-head h3 {
+      font-size: clamp(22px, 2.6vw, 28px);
+      font-weight: 500;
+      line-height: 1.22;
+      margin-bottom: 6px;
+    }
+
+    .case-subband-head p {
+      color: var(--text-secondary);
+      max-width: 640px;
+    }
+
+    .story-box {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: var(--text-primary);
+    }
+
+    .story-box p {
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .qa-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .qa-item {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 20px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+
+    .qa-num {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--accent);
+    }
+
+    .qa-question {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .qa-answer {
+      color: var(--text-secondary);
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+
+    .qa-answer p + p {
+      margin-top: 10px;
+    }
+
+    .qa-sublist {
+      margin-top: 12px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text-secondary);
+    }
+
+    .qa-sublist li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
     /* Page Switching (Per-Topic Pages) */
     body {
       min-height: 100vh;
@@ -973,6 +1068,8 @@
     .page-view.is-entering .case-note,
     .page-view.is-entering .evidence-item,
     .page-view.is-entering .shift-box,
+    .page-view.is-entering .story-box,
+    .page-view.is-entering .qa-item,
     .page-view.is-entering .footer-meta,
     .page-view.is-entering .member-row,
     .page-view.is-entering .map-toolbar,
@@ -1201,6 +1298,15 @@
         gap: 4px;
       }
 
+      .qa-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .story-box {
+        padding: 20px;
+      }
+
       .drawer {
         width: 100%;
       }
@@ -1250,9 +1356,9 @@
       </a>
       <nav class="nav-links" aria-label="Navigasi halaman">
         <a class="nav-link active" href="#beranda" data-page="beranda">Beranda</a>
-        <a class="nav-link" href="#peta-konsep" data-page="peta-konsep">Peta Konsep</a>
-        <a class="nav-link" href="#kerangka-analisis" data-page="kerangka-analisis">Kerangka Analisis</a>
         <a class="nav-link" href="#studi-kasus" data-page="studi-kasus">Studi Kasus</a>
+        <a class="nav-link" href="#kerangka-analisis" data-page="kerangka-analisis">Kerangka Analisis</a>
+        <a class="nav-link" href="#peta-konsep" data-page="peta-konsep">Peta Konsep</a>
         <a class="nav-link" href="#anggota" data-page="anggota">Kelompok 5</a>
       </nav>
     </div>
@@ -1328,12 +1434,11 @@
         <div class="container">
           <div class="kicker">Daftar Halaman Presentasi</div>
           <div class="topic-index-list">
-            <a class="topic-index-row" href="#peta-konsep" data-go-page="peta-konsep">
+            <a class="topic-index-row" href="#studi-kasus" data-go-page="studi-kasus">
               <span class="topic-index-num">01</span>
               <div>
-                <div class="topic-index-title">Peta Konsep Interaktif</div>
-                <div class="topic-index-desc">Visualisasi keterhubungan 24 simpul dengan filter cabang, zoom/pan, serta
-                  catatan detail tiap simpul.</div>
+                <div class="topic-index-title">Studi Kasus Dian</div>
+                <div class="topic-index-desc">Cerita lengkap kasus Dian, identifikasi masalah pola pikir, serta analisis kerangka pola pikir bertumbuh.</div>
               </div>
               <span class="topic-index-action">Buka halaman →</span>
             </a>
@@ -1341,24 +1446,22 @@
               <span class="topic-index-num">02</span>
               <div>
                 <div class="topic-index-title">Kerangka Analisis</div>
-                <div class="topic-index-desc">Sintesis terurut lima pilar: Fixed Mindset, Growth Mindset, MAR, MST, dan
-                  Pendidikan Indonesia.</div>
+                <div class="topic-index-desc">Sintesis terurut lima pilar: Fixed Mindset, Growth Mindset, MAR, MST, dan Pendidikan Indonesia.</div>
               </div>
               <span class="topic-index-action">Buka halaman →</span>
             </a>
-            <a class="topic-index-row" href="#studi-kasus" data-go-page="studi-kasus">
+            <a class="topic-index-row" href="#peta-konsep" data-go-page="peta-konsep">
               <span class="topic-index-num">03</span>
               <div>
-                <div class="topic-index-title">Studi Kasus Dian</div>
-                <div class="topic-index-desc">Kutipan utama, bukti perilaku di kelas, serta perbandingan respons pola
-                  tetap vs pola pikir bertumbuh.</div>
+                <div class="topic-index-title">Peta Konsep Interaktif</div>
+                <div class="topic-index-desc">Visualisasi keterhubungan 24 simpul dengan filter cabang, zoom/pan, serta catatan detail tiap simpul.</div>
               </div>
               <span class="topic-index-action">Buka halaman →</span>
             </a>
             <a class="topic-index-row" href="#anggota" data-go-page="anggota">
               <span class="topic-index-num">04</span>
               <div>
-                <div class="topic-index-title">Kelompok 5 &amp; Sumber Dokumen</div>
+                <div class="topic-index-title">Kelompok 5</div>
                 <div class="topic-index-desc">Informasi mata kuliah, dokumen sumber diskusi, dan daftar lengkap lima
                   anggota penyusun.</div>
               </div>
@@ -1875,9 +1978,8 @@
           </div>
 
           <div class="page-pager">
-            <a class="pager-link" href="#beranda" data-go-page="beranda">← Kembali ke Beranda</a>
-            <a class="pager-link next" href="#kerangka-analisis" data-go-page="kerangka-analisis">Selanjutnya: Kerangka
-              Analisis →</a>
+            <a class="pager-link" href="#kerangka-analisis" data-go-page="kerangka-analisis">← Sebelumnya: Kerangka Analisis</a>
+            <a class="pager-link next" href="#anggota" data-go-page="anggota">Selanjutnya: Kelompok 5 →</a>
           </div>
         </div>
       </section>
@@ -2003,83 +2105,143 @@
           </div>
 
           <div class="page-pager">
-            <a class="pager-link" href="#peta-konsep" data-go-page="peta-konsep">← Sebelumnya: Peta Konsep</a>
-            <a class="pager-link next" href="#studi-kasus" data-go-page="studi-kasus">Selanjutnya: Studi Kasus →</a>
+            <a class="pager-link" href="#studi-kasus" data-go-page="studi-kasus">← Sebelumnya: Studi Kasus</a>
+            <a class="pager-link next" href="#peta-konsep" data-go-page="peta-konsep">Selanjutnya: Peta Konsep →</a>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- HALAMAN 4: STUDI KASUS -->
+    <!-- HALAMAN 2: STUDI KASUS -->
     <div class="page-view" id="page-studi-kasus" data-page="studi-kasus">
       <section class="case-section" style="border-bottom:none;">
         <div class="container">
-          <div class="case-grid">
+          <div class="section-head">
             <div>
-              <div class="kicker">Bagian 03 · Potret Kasus 1.C</div>
-              <h2>Ketika ujian dimaknai sebagai vonis atas harga diri.</h2>
-              <blockquote class="case-quote">“Baginya, ujian bukanlah tes pengetahuan, namun tes atas dirinya sendiri.”
-              </blockquote>
-              <p class="case-note">Pada usia 16 tahun, beban menjaga citra peringkat tiga besar membuat Dian menyamakan
-                kesalahan akademik dengan kegagalan pribadi.</p>
+              <div class="kicker">Studi Kasus 1.C · Dokumen Kelompok 5</div>
+              <h2>Kisah Dian</h2>
+            </div>
+            <p>Narasi lengkap kasus Dian beserta identifikasi masalah pola pikir dan analisis dengan kerangka pola pikir bertumbuh.</p>
+          </div>
 
-              <div class="case-evidence">
-                <div class="evidence-item">
-                  <strong>Tim Debat</strong>
-                  <span>Menolak bergabung karena khawatir “mempermalukan tim jika kita kalah”.</span>
-                </div>
-                <div class="evidence-item">
-                  <strong>Tugas Proyek</strong>
-                  <span>Memilih topik termudah demi nilai A yang aman dibanding risiko nilai B.</span>
-                </div>
-                <div class="evidence-item">
-                  <strong>Menulis Esai</strong>
-                  <span>Menghabiskan lebih dari dua jam untuk satu paragraf karena terus meragukan pilihan kata.</span>
-                </div>
-                <div class="evidence-item">
-                  <strong>Matematika 85</strong>
-                  <span>Menilai skor 85 (tertinggi 90) sebagai bukti “Aku memang bodoh matematika”.</span>
-                </div>
-              </div>
+          <div class="story-box">
+              <p>Dian adalah seorang murid yang berusia 16 tahun. Dian selalu mendapatkan ranking 3 besar di kelasnya sejak SD. Ia dikenal dengan julukan ‘si pintar’ oleh keluarga, guru, dan teman-temannya. Orang tuanya selalu membanggakannya dan selalu menekankan agar Dian terus berprestasi. Pada suatu saat Dian menolak bergabung dengan tim debat sekolah, meskipun dia sangat tertarik, alasannya karena dia belum pernah ikut lomba debat sebelumnya. ‘Aku pasti akan mempermalukan tim jika kita kalah. Lebih baik aku tak usah ikut daripada mengecewakan’. Demikian pikirnya.</p>
+              <p>Pada setiap pelajaran yang menerapkan pembelajaran berbasis proyek, Dian selalu memilih topik yang paling mudah dan sudah dikuasainya. Ia lebih memilih mendapatkan nilai A yang aman daripada nilai A yang beresiko mendapatkan nilai B tetapi membuatnya belajar hal baru. Dian juga sering menunda-nunda untuk mulai menulis essay. Dia lebih banyak menghabiskan waktu untuk membuat kerangka yang ‘sempurna’ namun sulit untuk mulai menuliskan kalimat pertamanya. Ketakutannya membuat kalimat yang salah yang menghambatnya untuk mulai menuliskan essay-nya. Ia bisa menghabiskan waktu lebih dari dua jam hanya untuk menyusun satu paragraf, karena ia terus menerus mengedit dan meragukan setiap pilihan katanya. Perjuangannya untuk membuat essay-nya sempurna justru membuat Dian kelelahan dan menurun produktivitasnya.</p>
+              <p>Dian pernah mendapatkan nilai 85 pada ujian matematika, namun nilai tertinggi adalah 90 yang diraih oleh temannya. Ia melihat bahwa hasilnya itu mengecewakannya, dan mulai berpikir bahwa ‘aku memang bodoh matematika. Aku tidak cukup pintar’. Satu nilai saja yang berada di bawah ekspektasinya dianggap sebagai bukti bahwa dia sudah mengalami kegagalan. Kesalahan-kesalahan kecil, seperti salah menjawab pertanyaan guru, dianggapnya sebagai ‘cacat karakter’, dan selalu berpikir bahwa jika aku salah menjawab, maka aku adalah seorang yang gagal. Setiap sebelum memulai ujian Dian selalu mengalami gejala fisik seperti susah tidur, sakit perut, dan jantung berdebar. Tekanan yang diberikan kepada dirinya sendiri jauh lebih besar daripada tekanan dari ujian itu sendiri. Baginya, ujian bukanlah tes pengetahuan, namun tes atas dirinya sendiri.</p>
             </div>
 
-            <div class="shift-box">
-              <div class="kicker">Intervensi Pedagogis Guru</div>
-              <h3>Pergeseran cara pandang &amp; praktik kelas</h3>
-              <table class="shift-table">
-                <thead>
-                  <tr>
-                    <th>Respons Pola Tetap</th>
-                    <th>Pendekatan Growth Mindset</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Menilai skor 85 sebagai tanda ketidakmampuan diri.</td>
-                    <td>Memakai 15 poin yang meleset sebagai peta materi yang perlu diperkuat.</td>
-                  </tr>
-                  <tr>
-                    <td>Menunda draf pertama karena menuntut hasil sempurna.</td>
-                    <td>Menulis draf awal terlebih dahulu lalu memperbaikinya lewat revisi bertahap.</td>
-                  </tr>
-                  <tr>
-                    <td>Memuji hasil akhir dan predikat “anak pintar”.</td>
-                    <td>Mengapresiasi strategi belajar, ketekunan, dan kemajuan proses siswa.</td>
-                  </tr>
-                </tbody>
-              </table>
+          <!-- Identifikasi Masalah dan Pola Pikir -->
+          <div class="case-subband">
+            <div class="case-subband-head">
+              <div class="kicker">Bagian A · Identifikasi Masalah &amp; Pola Pikir</div>
+              <h3>Pertanyaan &amp; Jawaban Identifikasi</h3>
+              <p>Penelusuran akar masalah, bukti kutipan, serta faktor pembentuk pola pikir Dian.</p>
+            </div>
+            <div class="qa-list">
+              <article class="qa-item">
+                <div class="qa-num">01</div>
+                <div>
+                  <h4 class="qa-question">Apa yang menjadi inti masalah dalam kasus ini?</h4>
+                  <div class="qa-answer">
+                    <p>Inti masalah dalam kasus Dian adalah pola pikir tetap (<em>fixed mindset</em>) dan perfeksionisme berlebihan, sehingga ia takut gagal, menghindari tantangan, dan terlalu berorientasi pada hasil sempurna. Hal tersebut menghambat keberanian dan perkembangan dirinya dalam proses belajar.</p>
+                  </div>
+                </div>
+              </article>
 
-              <div class="teacher-quote">
-                <span class="kicker" style="margin-bottom:0;">Contoh Umpan Balik Positif di Kelas</span>
-                <p>“Tidak apa-apa jika jawabanmu belum tepat, mari kita pelajari kembali.”</p>
-              </div>
+              <article class="qa-item">
+                <div class="qa-num">02</div>
+                <div>
+                  <h4 class="qa-question">Pola pikir apa yang ditunjukkan oleh Dian? Berikan bukti kutipan dari cerita.</h4>
+                  <div class="qa-answer">
+                    <p>Dian menunjukkan pola pikir tetap (<em>fixed mindset</em>), yaitu keyakinan bahwa kemampuan dan kecerdasan seseorang bersifat tetap sehingga kegagalan dianggap sebagai bukti ketidakmampuan diri. Hal ini terlihat dari beberapa perilakunya berikut:</p>
+                    <ol class="qa-sublist" type="a">
+                      <li><strong>Takut menghadapi tantangan:</strong> “Aku pasti akan mempermalukan tim jika kita kalah. Lebih baik aku tak usah ikut daripada mengecewakan.” Kutipan ini menunjukkan bahwa Dian lebih memilih menghindari pengalaman baru karena takut gagal.</li>
+                      <li><strong>Menghindari kesalahan:</strong> Dian selalu memilih topik proyek yang paling mudah dan sudah dikuasainya. Hal ini menunjukkan bahwa ia lebih mengutamakan hasil yang aman daripada kesempatan untuk mengembangkan kemampuan.</li>
+                      <li><strong>Perfeksionisme berlebihan:</strong> Dian menghabiskan banyak waktu untuk membuat kerangka esai yang sempurna dan terus mengedit setiap pilihan katanya. Hal ini menunjukkan bahwa ia takut menghasilkan sesuatu yang tidak sempurna.</li>
+                      <li><strong>Menganggap kegagalan sebagai ketidakmampuan diri:</strong> “Aku memang bodoh matematika. Aku tidak cukup pintar.” Kutipan ini menunjukkan bahwa Dian menganggap nilai 85 sebagai bukti bahwa dirinya tidak memiliki kemampuan matematika.</li>
+                      <li><strong>Takut melakukan kesalahan:</strong> Dian menganggap bahwa salah menjawab pertanyaan merupakan “cacat karakter” dan bukti bahwa dirinya gagal.</li>
+                    </ol>
+                  </div>
+                </div>
+              </article>
+
+              <article class="qa-item">
+                <div class="qa-num">03</div>
+                <div>
+                  <h4 class="qa-question">Menurut Anda, apa yang membuat Dian memiliki pola pikir tersebut?</h4>
+                  <div class="qa-answer">
+                    <p>Pola pikir Dian kemungkinan terbentuk dari lingkungan keluarga dan sekolah yang terlalu menekankan prestasi akademik sebagai ukuran keberhasilan dan kecerdasan seseorang. Kebiasaannya mendapatkan peringkat tiga besar dan dikenal sebagai anak pintar membuat Dian merasa harus selalu mempertahankan prestasinya serta takut mengalami kegagalan. Hal ini terlihat ketika Dian menghindari lomba debat karena takut kalah, memilih tugas yang mudah demi mendapatkan nilai A, dan menganggap nilai 85 sebagai bukti bahwa dirinya tidak pintar matematika. Kondisi tersebut menunjukkan bahwa Dian lebih berfokus pada hasil dan pembuktian kemampuan diri daripada melihat tantangan dan kesalahan sebagai kesempatan untuk belajar dan berkembang.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Analisis dengan Kerangka Pola Pikir Bertumbuh -->
+          <div class="case-subband">
+            <div class="case-subband-head">
+              <div class="kicker">Bagian B · Analisis Kerangka Pola Pikir Bertumbuh</div>
+              <h3>Pertanyaan &amp; Jawaban Analisis</h3>
+              <p>Penerapan prinsip <em>growth mindset</em>, tindakan guru (<em>action</em>), keterampilan guru (<em>skillset</em>), dan alat kelas (<em>toolset</em>).</p>
+            </div>
+            <div class="qa-list">
+              <article class="qa-item">
+                <div class="qa-num">01</div>
+                <div>
+                  <h4 class="qa-question">Bagaimana prinsip pola pikir bertumbuh dapat diterapkan untuk mengubah cara berpikir Dian?</h4>
+                  <div class="qa-answer">
+                    <p>Prinsip <em>growth mindset</em> dapat diterapkan dengan membantu Dian memahami bahwa kecerdasan dan kemampuan bukan sesuatu yang tetap, tetapi dapat dikembangkan melalui usaha, latihan, strategi yang tepat, dan kemauan untuk belajar. Guru perlu mengubah cara pandang Dian terhadap tantangan dan kesalahan, bahwa kegagalan bukanlah bukti ketidakmampuan, melainkan kesempatan untuk memperbaiki diri. Misalnya, ketika mendapatkan nilai matematika 85, Dian perlu memahami bahwa nilai tersebut bukan tanda bahwa dirinya bodoh, tetapi menjadi bahan evaluasi untuk mengetahui materi yang masih perlu dipelajari. Dengan demikian, Dian dapat lebih berani mencoba hal baru, menghargai proses belajar, dan tidak hanya berorientasi pada nilai akhir.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="qa-item">
+                <div class="qa-num">02</div>
+                <div>
+                  <h4 class="qa-question">Apa tindakan (<em>action</em>) yang bisa dilakukan guru berdasarkan pemahaman tentang mindset Dian?</h4>
+                  <div class="qa-answer">
+                    <p>Guru dapat menerapkan tindakan nyata dalam proses pembelajaran melalui beberapa cara berikut:</p>
+                    <ol class="qa-sublist" type="a">
+                      <li><strong>Memberikan umpan balik konstruktif:</strong> Mengapresiasi usaha dan strategi belajar Dian, serta memberikan arahan terhadap bagian yang perlu diperbaiki, bukan hanya berfokus pada nilai akhir.</li>
+                      <li><strong>Menerapkan penilaian berbasis proses:</strong> Tidak hanya menilai hasil akhir, tetapi juga memperhatikan usaha, ketekunan, perkembangan, dan perbaikan yang dilakukan Dian.</li>
+                      <li><strong>Mendorong strategi belajar yang positif:</strong> Membimbing Dian untuk berani mencoba, tidak mudah menyerah ketika menghadapi kesulitan, serta menjadikan kesalahan sebagai bahan evaluasi.</li>
+                      <li><strong>Melakukan refleksi pembelajaran:</strong> Mengajak Dian mengevaluasi pengalaman belajarnya, mengenali kesulitan, dan menentukan strategi yang lebih baik untuk pembelajaran berikutnya.</li>
+                    </ol>
+                  </div>
+                </div>
+              </article>
+
+              <article class="qa-item">
+                <div class="qa-num">03</div>
+                <div>
+                  <h4 class="qa-question">Apa keterampilan (<em>skillset</em>) yang perlu dimiliki guru agar bisa membantu Dian?</h4>
+                  <div class="qa-answer">
+                    <p>Guru perlu memiliki keterampilan dalam merancang dan melaksanakan pembelajaran yang dapat mendorong perkembangan kemampuan serta kepercayaan diri peserta didik. Keterampilan tersebut meliputi kemampuan menyusun pembelajaran sesuai kebutuhan peserta didik, memberikan umpan balik yang membangun (<em>constructive feedback</em>), serta merancang kegiatan yang mendorong kolaborasi, refleksi, dan pemecahan masalah. Misalnya, guru memberikan pendampingan kepada Dian untuk berani mengikuti kegiatan debat, mencoba topik proyek yang belum dikuasai, serta membiasakan diri menyelesaikan tugas tanpa harus selalu menuntut hasil yang sempurna. Dengan demikian, Dian dapat belajar menghadapi tantangan dan memahami bahwa kesalahan merupakan bagian dari proses pengembangan kemampuan.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="qa-item">
+                <div class="qa-num">04</div>
+                <div>
+                  <h4 class="qa-question">Alat atau pendekatan apa (<em>toolset</em>) yang bisa digunakan di kelas?</h4>
+                  <div class="qa-answer">
+                    <ol class="qa-sublist" type="a">
+                      <li><strong>Jurnal refleksi:</strong> Guru meminta Dian menuliskan pengalaman belajar, kesulitan, dan hal yang berhasil dicapai agar ia dapat melihat perkembangan dirinya.</li>
+                      <li><strong>Umpan balik positif:</strong> Guru memberikan apresiasi terhadap usaha Dian, misalnya, “Tidak apa-apa jika jawabanmu belum tepat, mari kita pelajari kembali.”</li>
+                      <li><strong>Pembelajaran berbasis tantangan:</strong> Guru memberikan soal atau tugas dengan tingkat kesulitan bertahap agar Dian terbiasa menghadapi tantangan baru.</li>
+                      <li><strong>Diskusi dan kolaborasi:</strong> Guru mengajak Dian berdiskusi dalam kelompok untuk melatih keberanian menyampaikan pendapat dan menghargai perbedaan jawaban.</li>
+                      <li><strong>Penilaian berbasis proses:</strong> Guru memberikan penilaian berdasarkan usaha dan perkembangan Dian, bukan hanya nilai akhir, misalnya mengapresiasi proses perbaikan esainya meskipun belum sempurna.</li>
+                    </ol>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
 
           <div class="page-pager">
-            <a class="pager-link" href="#kerangka-analisis" data-go-page="kerangka-analisis">← Sebelumnya: Kerangka
-              Analisis</a>
-            <a class="pager-link next" href="#anggota" data-go-page="anggota">Selanjutnya: Kelompok 5 →</a>
+            <a class="pager-link" href="#beranda" data-go-page="beranda">← Kembali ke Beranda</a>
+            <a class="pager-link next" href="#kerangka-analisis" data-go-page="kerangka-analisis">Selanjutnya: Kerangka Analisis →</a>
           </div>
         </div>
       </section>
@@ -2120,7 +2282,7 @@
           </div>
 
           <div class="page-pager">
-            <a class="pager-link" href="#studi-kasus" data-go-page="studi-kasus">← Sebelumnya: Studi Kasus</a>
+            <a class="pager-link" href="#peta-konsep" data-go-page="peta-konsep">← Sebelumnya: Peta Konsep</a>
             <a class="pager-link next" href="#beranda" data-go-page="beranda">Kembali ke Beranda →</a>
           </div>
         </div>
