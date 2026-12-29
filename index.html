@@ -1,0 +1,2744 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Konsep: Kasus Dian — Pola Pikir Bertumbuh (Growth Mindset)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #F6F3EC;
+      --bg-secondary: #EDE8DD;
+      --text-primary: #1B1917;
+      --text-secondary: #5C564E;
+      --border: #D8D1C4;
+      --accent: #9A3412;
+      --font-serif: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    /* Masthead */
+    .masthead {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border);
+      border-radius: 0px;
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-top: 18px;
+      padding-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .site-mark {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .site-mark strong {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .site-mark span {
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 4px 0;
+      border-bottom: 1px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+      transition: color 0.18s ease, transform 0.15s ease;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background-color: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-link:active {
+      transform: translateY(1px);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Buttons & Inputs (2px radius) */
+    /* Buttons & Inputs (softened corners + tactile click animation) */
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 2px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--bg-secondary);
+      border-color: var(--text-secondary);
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    .btn:focus-visible,
+    .filter-btn:focus-visible,
+    .drawer-close:focus-visible,
+    .nav-link:focus-visible,
+    .topic-index-row:focus-visible,
+    .pager-link:focus-visible,
+    .row-jump:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: #7C2D12;
+      border-color: #7C2D12;
+      color: var(--bg-primary);
+    }
+
+    .btn-sm {
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+
+    .btn-icon {
+      padding: 6px 10px;
+      min-width: 34px;
+    }
+
+    @keyframes clickTap {
+      0% {
+        transform: scale(1);
+      }
+
+      45% {
+        transform: scale(0.95);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .is-tapped {
+      animation: clickTap 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Hero Section (Asymmetric 2-Column) */
+    .hero-section {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--border);
+      border-radius: 0px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(34px, 4.2vw, 48px);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-copy p.lead {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin-bottom: 28px;
+    }
+
+    .hero-visual {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 0px;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-caption {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    /* Mind Map Section */
+    .map-section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+      border-radius: 0px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: clamp(26px, 3vw, 34px);
+      font-weight: 500;
+      line-height: 1.18;
+    }
+
+    .section-head p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 460px;
+    }
+
+    .map-toolbar {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-bottom: none;
+      border-radius: 0px;
+      border-radius: 10px 10px 0 0;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      appearance: none;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 2px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-primary);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--text-secondary);
+      transform: translateY(-1px);
+    }
+
+    .filter-btn:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    .filter-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg-primary);
+    }
+
+    .map-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .zoom-readout {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      min-width: 46px;
+      text-align: center;
+    }
+
+    .map-stage {
+      position: relative;
+      height: 680px;
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 0px;
+      overflow: hidden;
+    }
+
+    .map-viewport {
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+    }
+
+    .map-viewport:active {
+      cursor: grabbing;
+    }
+
+    #mindmap-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .mm-node {
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .mm-node rect.card {
+      transition: stroke 0.15s ease, stroke-width 0.15s ease;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: stroke 0.16s ease, stroke-width 0.16s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mm-node:hover rect.card {
+      stroke: var(--accent);
+      stroke-width: 2;
+      transform: scale(1.015);
+    }
+
+    .mm-node:active rect.card {
+      transform: scale(0.985);
+    }
+
+    .mm-node.selected rect.card {
+      stroke: var(--accent);
+      stroke-width: 2.5;
+    }
+
+    .mm-edge {
+      transition: opacity 0.2s ease;
+    }
+
+    .dimmed {
+      opacity: 0.15 !important;
+    }
+
+    .map-legend {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 16px;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0px;
+      border-radius: 0 0 10px 10px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      flex-wrap: wrap;
+    }
+
+    .legend-items {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .line-solid {
+      width: 22px;
+      height: 2px;
+      background-color: var(--text-secondary);
+    }
+
+    .line-dash {
+      width: 22px;
+      height: 0;
+      border-top: 2px dashed var(--accent);
+    }
+
+    /* Editorial Detail Panel (Inside Stage) */
+    .drawer {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      top: 12px;
+      right: 12px;
+      bottom: 12px;
+      width: 360px;
+      max-width: 100%;
+      max-width: calc(100% - 24px);
+      background-color: var(--bg-primary);
+      border-left: 1px solid var(--border);
+      border-radius: 0px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      z-index: 20;
+      transform: translateX(0);
+      transition: transform 0.22s ease;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+    }
+
+    .drawer.closed {
+      transform: translateX(100%);
+      transform: translateX(calc(100% + 20px));
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .drawer-header {
+      padding: 20px 22px 16px;
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-cat {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .drawer-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .drawer-close {
+      appearance: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 2px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .drawer-close:hover {
+      border-color: var(--text-primary);
+      background-color: var(--bg-secondary);
+      transform: scale(1.05);
+    }
+
+    .drawer-close:active {
+      transform: scale(0.93);
+    }
+
+    .drawer-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-primary);
+    }
+
+    .drawer-section h4 {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-quote {
+      background-color: var(--bg-secondary);
+      border-left: 2px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 12px 14px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    .drawer-list {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text-secondary);
+    }
+
+    .drawer-tip {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-primary);
+    }
+
+    /* Section 2: Numbered List with Horizontal Rules */
+    .analysis-section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+      border-radius: 0px;
+    }
+
+    .numbered-list {
+      margin-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .numbered-row {
+      display: grid;
+      grid-template-columns: 72px 260px 1fr;
+      gap: 28px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+
+    .row-num {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .row-title h3 {
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .row-title span {
+      display: block;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .row-body ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text-secondary);
+    }
+
+    .row-body li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Section 3: 2-Column Case Study & Quote Band */
+    .case-section {
+      padding: 72px 0;
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      border-radius: 0px;
+    }
+
+    .case-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .case-quote {
+      border-left: 2px solid var(--accent);
+      padding-left: 20px;
+      margin: 20px 0 24px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 24px;
+      line-height: 1.38;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .case-note {
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .case-evidence {
+      border-top: 1px solid var(--border);
+    }
+
+    .evidence-item {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+    }
+
+    .evidence-item strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .evidence-item span {
+      color: var(--text-secondary);
+    }
+
+    .shift-box {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 0px;
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    .shift-box h3 {
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .shift-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 22px;
+      font-size: 14.5px;
+    }
+
+    .shift-table th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      padding: 0 0 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .shift-table td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+    }
+
+    .shift-table td:last-child {
+      padding-right: 0;
+      color: var(--text-primary);
+    }
+
+    .teacher-quote {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .teacher-quote p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.45;
+      color: var(--text-primary);
+      margin-top: 6px;
+    }
+
+    /* Page Switching (Per-Topic Pages) */
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    .page-view {
+      display: none;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    .topic-index {
+      padding: 40px 0 64px;
+      border-radius: 0px;
+    }
+
+    .topic-index-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .topic-index-row {
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 20px;
+      align-items: center;
+      padding: 18px 0;
+      padding: 18px 10px;
+      border-bottom: 1px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+      transition: background-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .topic-index-row:hover {
+      background-color: var(--bg-secondary);
+    }
+
+    .topic-index-row:active {
+      transform: scale(0.992);
+    }
+
+    .topic-index-row:hover .topic-index-title {
+      color: var(--accent);
+    }
+
+    .topic-index-num {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .topic-index-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      transition: color 0.15s ease;
+      transition: color 0.16s ease;
+    }
+
+    .topic-index-desc {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    .topic-index-action {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .topic-index-row:hover .topic-index-action {
+      transform: translateX(4px);
+    }
+
+    .row-jump {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      border-bottom: 1px solid transparent;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.16s ease;
+    }
+
+    .row-jump:hover {
+      border-bottom-color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    .row-jump:active {
+      transform: translateX(1px) scale(0.98);
+    }
+
+    .hero-pillar {
+      cursor: pointer;
+    }
+
+    .hero-pillar rect {
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: stroke 0.16s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-pillar:hover rect {
+      stroke: var(--accent);
+      transform: translateX(3px);
+    }
+
+    .hero-pillar:active rect {
+      transform: scale(0.98);
+    }
+
+    .page-pager {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .pager-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 0;
+      border-bottom: 1px solid transparent;
+      padding: 6px 10px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .pager-link:hover {
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+      border-color: var(--border);
+      transform: translateY(-1px);
+    }
+
+    .pager-link:active {
+      transform: scale(0.97);
+    }
+
+    .pager-link.next {
+      color: var(--accent);
+    }
+
+    .pager-link.next:hover {
+      border-bottom-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Text Entrance Animations on Page Entry */
+    @keyframes editorialTextIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .page-view.is-entering .kicker,
+    .page-view.is-entering h1,
+    .page-view.is-entering h2,
+    .page-view.is-entering .hero-copy p.lead,
+    .page-view.is-entering .hero-copy .btn,
+    .page-view.is-entering .hero-visual,
+    .page-view.is-entering .section-head p,
+    .page-view.is-entering .topic-index-row,
+    .page-view.is-entering .numbered-row,
+    .page-view.is-entering .case-quote,
+    .page-view.is-entering .case-note,
+    .page-view.is-entering .evidence-item,
+    .page-view.is-entering .shift-box,
+    .page-view.is-entering .footer-meta,
+    .page-view.is-entering .member-row,
+    .page-view.is-entering .map-toolbar,
+    .page-view.is-entering .map-stage {
+      opacity: 0;
+      animation: editorialTextIn 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .page-view.is-entering .kicker {
+      animation-delay: 0.02s;
+    }
+
+    .page-view.is-entering h1,
+    .page-view.is-entering h2 {
+      animation-delay: 0.08s;
+    }
+
+    .page-view.is-entering .hero-copy p.lead,
+    .page-view.is-entering .section-head p,
+    .page-view.is-entering .case-quote {
+      animation-delay: 0.14s;
+    }
+
+    .page-view.is-entering .hero-copy .btn,
+    .page-view.is-entering .case-note,
+    .page-view.is-entering .map-toolbar {
+      animation-delay: 0.18s;
+    }
+
+    .page-view.is-entering .hero-visual,
+    .page-view.is-entering .map-stage,
+    .page-view.is-entering .shift-box {
+      animation-delay: 0.22s;
+    }
+
+    .page-view.is-entering .topic-index-row:nth-child(1),
+    .page-view.is-entering .numbered-row:nth-child(1),
+    .page-view.is-entering .evidence-item:nth-child(1),
+    .page-view.is-entering .member-row:nth-child(1) {
+      animation-delay: 0.14s;
+    }
+
+    .page-view.is-entering .topic-index-row:nth-child(2),
+    .page-view.is-entering .numbered-row:nth-child(2),
+    .page-view.is-entering .evidence-item:nth-child(2),
+    .page-view.is-entering .member-row:nth-child(2) {
+      animation-delay: 0.20s;
+    }
+
+    .page-view.is-entering .topic-index-row:nth-child(3),
+    .page-view.is-entering .numbered-row:nth-child(3),
+    .page-view.is-entering .evidence-item:nth-child(3),
+    .page-view.is-entering .member-row:nth-child(3) {
+      animation-delay: 0.26s;
+    }
+
+    .page-view.is-entering .topic-index-row:nth-child(4),
+    .page-view.is-entering .numbered-row:nth-child(4),
+    .page-view.is-entering .evidence-item:nth-child(4),
+    .page-view.is-entering .member-row:nth-child(4) {
+      animation-delay: 0.32s;
+    }
+
+    .page-view.is-entering .numbered-row:nth-child(5),
+    .page-view.is-entering .member-row:nth-child(5) {
+      animation-delay: 0.38s;
+    }
+
+    .drawer:not(.closed) .drawer-section,
+    .drawer:not(.closed) .drawer-tip {
+      animation: editorialTextIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .page-view.is-entering *,
+      .drawer *,
+      .btn,
+      .filter-btn,
+      .nav-link::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* Kelompok 5 Dedicated Page */
+    .anggota-section {
+      padding: 64px 0 72px;
+      border-radius: 0px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: start;
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-meta h3 {
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .footer-meta p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .member-table {
+      border-top: 1px solid var(--border);
+    }
+
+    .member-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15.5px;
+    }
+
+    .member-nim {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Quiet Colophon Bar */
+    .colophon-bar {
+      background-color: var(--bg-primary);
+      border-top: 1px solid var(--border);
+      border-radius: 0px;
+      padding: 18px 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .colophon-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .colophon-link {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background-color: var(--text-primary);
+      color: var(--bg-primary);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 2px;
+      border-radius: 5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 920px) {
+
+      .hero-grid,
+      .case-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .numbered-row {
+        grid-template-columns: 56px 1fr;
+        gap: 16px;
+      }
+
+      .row-body {
+        grid-column: 1 / -1;
+      }
+
+      .map-stage {
+        height: 540px;
+      }
+    }
+
+    @media (max-width: 640px) {
+
+      .hero-section,
+      .map-section,
+      .analysis-section,
+      .case-section,
+      .anggota-section {
+        padding: 44px 0;
+      }
+
+      .topic-index-row {
+        grid-template-columns: 44px 1fr;
+        gap: 10px;
+      }
+
+      .topic-index-action {
+        grid-column: 2;
+      }
+
+      .evidence-item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .drawer {
+        width: 100%;
+      }
+    }
+
+    @media print {
+
+      .masthead,
+      .map-toolbar,
+      .map-legend,
+      .drawer,
+      .page-pager,
+      .colophon-bar,
+      .toast {
+        display: none !important;
+      }
+
+      body {
+        background-color: #FFFFFF;
+      }
+
+      .map-section {
+        padding: 0;
+        border: none;
+      }
+
+      .map-stage {
+        height: auto;
+        border: none;
+      }
+
+      #mindmap-svg {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="site-mark" href="#beranda" data-go-page="beranda">
+        <strong>Kasus Dian — Pola Pikir Bertumbuh</strong>
+        <span>Kelompok 5 · Presentasi Peta Konsep</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi halaman">
+        <a class="nav-link active" href="#beranda" data-page="beranda">Beranda</a>
+        <a class="nav-link" href="#peta-konsep" data-page="peta-konsep">Peta Konsep</a>
+        <a class="nav-link" href="#kerangka-analisis" data-page="kerangka-analisis">Kerangka Analisis</a>
+        <a class="nav-link" href="#studi-kasus" data-page="studi-kasus">Studi Kasus</a>
+        <a class="nav-link" href="#anggota" data-page="anggota">Kelompok 5</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HALAMAN 1: BERANDA -->
+    <div class="page-view active" id="page-beranda" data-page="beranda">
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="kicker">Kasus 1.C · Pertumbuhan Akademik &amp; Ketangguhan</div>
+            <h1>Membebaskan murid berprestasi dari rasa takut akan kegagalan.</h1>
+            <p class="lead">Presentasi peta konsep ini memetakan bagaimana pola pikir tetap pada kasus Dian
+              ditransformasikan menjadi pola pikir bertumbuh melalui kerangka MAR, kerangka MST, serta relevansinya bagi
+              pendidikan di Indonesia.</p>
+            <a class="btn btn-primary" href="#peta-konsep" data-go-page="peta-konsep">Telusuri Peta Konsep</a>
+          </div>
+
+          <figure class="hero-visual" aria-label="Skema ringkas struktur lima pilar analisis kasus Dian">
+            <svg viewBox="0 0 460 320" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Diagram struktur utama dari Kasus Dian ke lima pilar konsep">
+              <rect x="0" y="0" width="460" height="320" fill="#EDE8DD" />
+              <rect x="0" y="0" width="460" height="320" rx="6" fill="#EDE8DD" />
+              <line x1="168" y1="160" x2="245" y2="52" stroke="#5C564E" stroke-width="1.2" />
+              <line x1="168" y1="160" x2="245" y2="106" stroke="#9A3412" stroke-width="1.4" stroke-dasharray="4 3" />
+              <line x1="168" y1="160" x2="245" y2="160" stroke="#5C564E" stroke-width="1.2" />
+              <line x1="168" y1="160" x2="245" y2="214" stroke="#5C564E" stroke-width="1.2" />
+              <line x1="168" y1="160" x2="245" y2="268" stroke="#5C564E" stroke-width="1.2" />
+
+              <rect x="24" y="106" width="144" height="108" fill="#1B1917" />
+              <rect x="24" y="106" width="144" height="108" rx="6" fill="#1B1917" />
+              <text x="38" y="132" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600"
+                fill="#D8D1C4" letter-spacing="1">POROS KASUS</text>
+              <text x="38" y="158" font-family="'Newsreader', Georgia, serif" font-size="18" font-weight="600"
+                fill="#F6F3EC">Dian (16 Thn)</text>
+              <text x="38" y="180" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5"
+                fill="#EDE8DD">Peringkat 3 besar,</text>
+              <text x="38" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" fill="#EDE8DD">takut
+                berbuat salah</text>
+
+              <g class="hero-pillar" data-go-page="peta-konsep" data-go-filter="fixed">
+                <rect x="245" y="34" width="191" height="36" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <rect x="245" y="34" width="191" height="36" rx="5" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <text x="257" y="56" font-family="'Newsreader', Georgia, serif" font-size="13" font-weight="600"
+                  fill="#1B1917">01 · Fixed Mindset</text>
+              </g>
+              <g class="hero-pillar" data-go-page="peta-konsep" data-go-filter="growth">
+                <rect x="245" y="88" width="191" height="36" fill="#9A3412" />
+                <rect x="245" y="88" width="191" height="36" rx="5" fill="#9A3412" />
+                <text x="257" y="110" font-family="'Newsreader', Georgia, serif" font-size="13" font-weight="600"
+                  fill="#F6F3EC">02 · Growth Mindset</text>
+              </g>
+              <g class="hero-pillar" data-go-page="peta-konsep" data-go-filter="mar">
+                <rect x="245" y="142" width="191" height="36" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <rect x="245" y="142" width="191" height="36" rx="5" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <text x="257" y="164" font-family="'Newsreader', Georgia, serif" font-size="13" font-weight="600"
+                  fill="#1B1917">03 · Kerangka MAR</text>
+              </g>
+              <g class="hero-pillar" data-go-page="peta-konsep" data-go-filter="mst">
+                <rect x="245" y="196" width="191" height="36" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <rect x="245" y="196" width="191" height="36" rx="5" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <text x="257" y="218" font-family="'Newsreader', Georgia, serif" font-size="13" font-weight="600"
+                  fill="#1B1917">04 · Kerangka MST</text>
+              </g>
+              <g class="hero-pillar" data-go-page="peta-konsep" data-go-filter="indo">
+                <rect x="245" y="250" width="191" height="36" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <rect x="245" y="250" width="191" height="36" rx="5" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <text x="257" y="272" font-family="'Newsreader', Georgia, serif" font-size="13" font-weight="600"
+                  fill="#1B1917">05 · Konteks Indonesia</text>
+              </g>
+            </svg>
+            <figcaption class="hero-caption">Skema 1.0 — Klik salah satu pilar pada skema atau pilih halaman topik di
+              bawah ini.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="topic-index" aria-label="Daftar halaman topik">
+        <div class="container">
+          <div class="kicker">Daftar Halaman Presentasi</div>
+          <div class="topic-index-list">
+            <a class="topic-index-row" href="#peta-konsep" data-go-page="peta-konsep">
+              <span class="topic-index-num">01</span>
+              <div>
+                <div class="topic-index-title">Peta Konsep Interaktif</div>
+                <div class="topic-index-desc">Visualisasi keterhubungan 24 simpul dengan filter cabang, zoom/pan, serta
+                  catatan detail tiap simpul.</div>
+              </div>
+              <span class="topic-index-action">Buka halaman →</span>
+            </a>
+            <a class="topic-index-row" href="#kerangka-analisis" data-go-page="kerangka-analisis">
+              <span class="topic-index-num">02</span>
+              <div>
+                <div class="topic-index-title">Kerangka Analisis</div>
+                <div class="topic-index-desc">Sintesis terurut lima pilar: Fixed Mindset, Growth Mindset, MAR, MST, dan
+                  Pendidikan Indonesia.</div>
+              </div>
+              <span class="topic-index-action">Buka halaman →</span>
+            </a>
+            <a class="topic-index-row" href="#studi-kasus" data-go-page="studi-kasus">
+              <span class="topic-index-num">03</span>
+              <div>
+                <div class="topic-index-title">Studi Kasus Dian</div>
+                <div class="topic-index-desc">Kutipan utama, bukti perilaku di kelas, serta perbandingan respons pola
+                  tetap vs pola pikir bertumbuh.</div>
+              </div>
+              <span class="topic-index-action">Buka halaman →</span>
+            </a>
+            <a class="topic-index-row" href="#anggota" data-go-page="anggota">
+              <span class="topic-index-num">04</span>
+              <div>
+                <div class="topic-index-title">Kelompok 5 &amp; Sumber Dokumen</div>
+                <div class="topic-index-desc">Informasi mata kuliah, dokumen sumber diskusi, dan daftar lengkap lima
+                  anggota penyusun.</div>
+              </div>
+              <span class="topic-index-action">Buka halaman →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HALAMAN 2: PETA KONSEP INTERAKTIF -->
+    <div class="page-view" id="page-peta-konsep" data-page="peta-konsep">
+      <section class="map-section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="kicker">Bagian 01 · Eksplorasi Visual</div>
+              <h2>Peta Konsep Interaktif</h2>
+            </div>
+            <p>Pilih cabang konsep untuk menyorot jalur keterhubungan, geser kanvas, atau klik simpul mana pun untuk
+              membaca bukti kasus dan catatan praktik guru.</p>
+          </div>
+
+          <div class="map-toolbar">
+            <div class="filter-group" role="tablist" aria-label="Filter cabang peta konsep">
+              <button class="filter-btn active" data-filter="all" type="button">Semua Konsep</button>
+              <button class="filter-btn" data-filter="fixed" type="button">Fixed Mindset</button>
+              <button class="filter-btn" data-filter="growth" type="button">Growth Mindset</button>
+              <button class="filter-btn" data-filter="mar" type="button">Kerangka MAR</button>
+              <button class="filter-btn" data-filter="mst" type="button">Kerangka MST</button>
+              <button class="filter-btn" data-filter="indo" type="button">Pendidikan Indonesia</button>
+            </div>
+
+            <div class="map-actions">
+              <button class="btn btn-sm btn-icon" id="zoom-out" type="button" aria-label="Perkecil">−</button>
+              <span class="zoom-readout" id="zoom-readout">100%</span>
+              <button class="btn btn-sm btn-icon" id="zoom-in" type="button" aria-label="Perbesar">+</button>
+              <button class="btn btn-sm" id="zoom-fit" type="button">Reset</button>
+              <button class="btn btn-sm" id="btn-download-svg" type="button">Unduh SVG</button>
+              <button class="btn btn-sm" id="btn-print" type="button">Cetak</button>
+            </div>
+          </div>
+
+          <div class="map-stage">
+            <div class="map-viewport" id="map-viewport">
+              <svg id="mindmap-svg" viewBox="0 0 1860 1300" xmlns="http://www.w3.org/2000/svg" role="img"
+                aria-label="Peta konsep keterhubungan Fixed Mindset, Growth Mindset, Kerangka MAR, Kerangka MST, dan pentingnya dalam pendidikan di Indonesia berdasarkan kasus Dian.">
+                <defs>
+                  <marker id="arr-ink" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#5C564E" />
+                  </marker>
+                  <marker id="arr-dark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#1B1917" />
+                  </marker>
+                  <marker id="arr-accent" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#9A3412" />
+                  </marker>
+                </defs>
+
+                <!-- Editorial Zone Frames -->
+                <rect x="24" y="24" width="600" height="500" rx="0" fill="#EDE8DD" fill-opacity="0.58" stroke="#D8D1C4"
+                  stroke-dasharray="5 5" />
+                <rect x="24" y="24" width="600" height="500" rx="12" fill="#EDE8DD" fill-opacity="0.58" stroke="#D8D1C4"
+                  stroke-dasharray="5 5" />
+                <text x="46" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700"
+                  fill="#5C564E" letter-spacing="1.2">01 · POLA PIKIR TETAP (FIXED MINDSET)</text>
+
+                <rect x="1236" y="24" width="600" height="500" rx="0" fill="#EDE8DD" fill-opacity="0.58"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <rect x="1236" y="24" width="600" height="500" rx="12" fill="#EDE8DD" fill-opacity="0.58"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <text x="1258" y="54" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700"
+                  fill="#9A3412" letter-spacing="1.2">02 · POLA PIKIR BERTUMBUH (GROWTH MINDSET)</text>
+
+                <rect x="24" y="585" width="600" height="455" rx="0" fill="#EDE8DD" fill-opacity="0.58" stroke="#D8D1C4"
+                  stroke-dasharray="5 5" />
+                <rect x="24" y="585" width="600" height="455" rx="12" fill="#EDE8DD" fill-opacity="0.58"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <text x="46" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700"
+                  fill="#5C564E" letter-spacing="1.2">03 · KERANGKA M – A – R</text>
+
+                <rect x="1236" y="585" width="600" height="455" rx="0" fill="#EDE8DD" fill-opacity="0.58"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <rect x="1236" y="585" width="600" height="455" rx="12" fill="#EDE8DD" fill-opacity="0.58"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <text x="1258" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700"
+                  fill="#5C564E" letter-spacing="1.2">04 · KERANGKA M – S – T</text>
+
+                <rect x="540" y="886" width="780" height="328" rx="0" fill="#EDE8DD" fill-opacity="0.7" stroke="#D8D1C4"
+                  stroke-dasharray="5 5" />
+                <rect x="698" y="896" width="464" height="24" rx="0" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <rect x="540" y="886" width="780" height="328" rx="12" fill="#EDE8DD" fill-opacity="0.7"
+                  stroke="#D8D1C4" stroke-dasharray="5 5" />
+                <rect x="698" y="896" width="464" height="24" rx="5" fill="#F6F3EC" stroke="#D8D1C4" stroke-width="1" />
+                <text x="930" y="912" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11"
+                  font-weight="700" fill="#1B1917" letter-spacing="1.1">05 · PENTINGNYA GROWTH MINDSET DALAM PENDIDIKAN
+                  INDONESIA</text>
+
+                <!-- EDGES LAYER -->
+                <g id="edges-layer">
+                  <!-- Center to Primary Pillars -->
+                  <path class="mm-edge" data-groups="fixed" d="M785,540 C690,500 620,390 505,305" fill="none"
+                    stroke="#1B1917" stroke-width="2.2" marker-end="url(#arr-dark)" />
+                  <g class="mm-edge" data-groups="fixed">
+                    <rect x="572" y="422" width="146" height="24" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <rect x="572" y="422" width="146" height="24" rx="5" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <text x="645" y="438" text-anchor="middle" font-size="11" font-weight="600" fill="#1B1917">Gejala
+                      utama Dian</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="growth" d="M1075,540 C1170,500 1240,390 1355,305" fill="none"
+                    stroke="#9A3412" stroke-width="2.4" marker-end="url(#arr-accent)" />
+                  <g class="mm-edge" data-groups="growth">
+                    <rect x="1142" y="422" width="148" height="24" rx="0" fill="#F6F3EC" stroke="#9A3412"
+                      stroke-width="1" />
+                    <rect x="1142" y="422" width="148" height="24" rx="5" fill="#F6F3EC" stroke="#9A3412"
+                      stroke-width="1" />
+                    <text x="1216" y="438" text-anchor="middle" font-size="11" font-weight="600" fill="#9A3412">Solusi
+                      perubahan</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="mar" d="M785,635 C680,670 615,720 515,748" fill="none"
+                    stroke="#1B1917" stroke-width="2.2" marker-end="url(#arr-dark)" />
+                  <g class="mm-edge" data-groups="mar">
+                    <rect x="574" y="676" width="150" height="24" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <rect x="574" y="676" width="150" height="24" rx="5" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <text x="649" y="692" text-anchor="middle" font-size="11" font-weight="600" fill="#1B1917">Alur
+                      tindakan guru</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="mst" d="M1075,635 C1180,670 1245,720 1345,748" fill="none"
+                    stroke="#1B1917" stroke-width="2.2" marker-end="url(#arr-dark)" />
+                  <g class="mm-edge" data-groups="mst">
+                    <rect x="1136" y="676" width="154" height="24" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <rect x="1136" y="676" width="154" height="24" rx="5" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <text x="1213" y="692" text-anchor="middle" font-size="11" font-weight="600" fill="#1B1917">Bekal
+                      &amp; alat guru</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="indo" d="M930,665 L930,894" fill="none" stroke="#1B1917"
+                    stroke-width="2.2" marker-end="url(#arr-dark)" />
+                  <g class="mm-edge" data-groups="indo">
+                    <rect x="850" y="772" width="160" height="26" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <rect x="850" y="772" width="160" height="26" rx="5" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <text x="930" y="789" text-anchor="middle" font-size="11" font-weight="600" fill="#1B1917">Relevansi
+                      nasional</text>
+                  </g>
+
+                  <!-- Cross-framework Causal Arrows -->
+                  <path class="mm-edge" data-groups="fixed growth" d="M510,235 C760,150 1100,150 1350,235" fill="none"
+                    stroke="#9A3412" stroke-width="2.4" stroke-dasharray="8 5" marker-end="url(#arr-accent)" />
+                  <g class="mm-edge" data-groups="fixed growth">
+                    <rect x="735" y="148" width="390" height="32" rx="0" fill="#F6F3EC" stroke="#9A3412"
+                      stroke-width="1.2" />
+                    <rect x="735" y="148" width="390" height="32" rx="6" fill="#F6F3EC" stroke="#9A3412"
+                      stroke-width="1.2" />
+                    <text x="930" y="168" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="13"
+                      font-weight="600" fill="#9A3412">Ditransformasi lewat Umpan Balik, Usaha &amp; Refleksi</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="mar mst" d="M520,810 C740,842 1120,842 1340,810" fill="none"
+                    stroke="#5C564E" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arr-ink)" />
+                  <g class="mm-edge" data-groups="mar mst">
+                    <rect x="795" y="818" width="270" height="24" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <rect x="795" y="818" width="270" height="24" rx="5" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1" />
+                    <text x="930" y="834" text-anchor="middle" font-size="11" font-weight="600" fill="#5C564E">Saling
+                      menguatkan di praktik kelas</text>
+                  </g>
+
+                  <path class="mm-edge" data-groups="mar indo" d="M525,955 C585,990 660,1000 745,976" fill="none"
+                    stroke="#5C564E" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="mst indo" d="M1335,955 C1275,990 1200,1000 1115,976" fill="none"
+                    stroke="#5C564E" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#arr-ink)" />
+
+                  <!-- Fixed Mindset Hierarchy -->
+                  <path class="mm-edge" data-groups="fixed" d="M395,215 L395,152" fill="none" stroke="#5C564E"
+                    stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="fixed" d="M290,235 C255,210 240,175 210,160" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="fixed" d="M290,260 L238,260" fill="none" stroke="#5C564E"
+                    stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="fixed" d="M290,285 C255,315 245,355 232,375" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="fixed" d="M395,305 L395,372" fill="none" stroke="#5C564E"
+                    stroke-width="1.6" marker-end="url(#arr-ink)" />
+
+                  <!-- Growth Mindset Hierarchy -->
+                  <path class="mm-edge" data-groups="growth" d="M1465,215 L1465,152" fill="none" stroke="#9A3412"
+                    stroke-width="1.6" marker-end="url(#arr-accent)" />
+                  <path class="mm-edge" data-groups="growth" d="M1570,238 L1624,185" fill="none" stroke="#9A3412"
+                    stroke-width="1.6" marker-end="url(#arr-accent)" />
+                  <path class="mm-edge" data-groups="growth" d="M1570,275 L1624,310" fill="none" stroke="#9A3412"
+                    stroke-width="1.6" marker-end="url(#arr-accent)" />
+                  <path class="mm-edge" data-groups="growth" d="M1465,305 L1465,372" fill="none" stroke="#9A3412"
+                    stroke-width="1.6" marker-end="url(#arr-accent)" />
+
+                  <!-- MAR Internal Causal Chain -->
+                  <path class="mm-edge" data-groups="mar" d="M335,735 C290,715 265,700 238,690" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="mar" d="M145,738 L145,798" fill="none" stroke="#1B1917"
+                    stroke-width="2" marker-end="url(#arr-dark)" />
+                  <path class="mm-edge" data-groups="mar" d="M235,905 C280,938 308,950 326,954" fill="none"
+                    stroke="#1B1917" stroke-width="2" marker-end="url(#arr-dark)" />
+                  <path class="mm-edge" data-groups="mar" d="M415,820 L415,902" fill="none" stroke="#5C564E"
+                    stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arr-ink)" />
+
+                  <!-- MST Internal Causal Chain -->
+                  <path class="mm-edge" data-groups="mst" d="M1525,735 C1570,715 1595,700 1622,690" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="mst" d="M1715,738 L1715,798" fill="none" stroke="#1B1917"
+                    stroke-width="2" marker-end="url(#arr-dark)" />
+                  <path class="mm-edge" data-groups="mst" d="M1625,905 C1580,938 1552,950 1534,954" fill="none"
+                    stroke="#1B1917" stroke-width="2" marker-end="url(#arr-dark)" />
+                  <path class="mm-edge" data-groups="mst" d="M1445,820 L1445,902" fill="none" stroke="#5C564E"
+                    stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arr-ink)" />
+
+                  <!-- Indonesia Hierarchy -->
+                  <path class="mm-edge" data-groups="indo" d="M840,1016 C790,1036 740,1048 705,1062" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="indo" d="M930,1016 L930,1062" fill="none" stroke="#5C564E"
+                    stroke-width="1.6" marker-end="url(#arr-ink)" />
+                  <path class="mm-edge" data-groups="indo" d="M1020,1016 C1070,1036 1120,1048 1155,1062" fill="none"
+                    stroke="#5C564E" stroke-width="1.6" marker-end="url(#arr-ink)" />
+                </g>
+
+                <!-- NODES LAYER -->
+                <g id="nodes-layer">
+                  <!-- CENTRAL HUB -->
+                  <g class="mm-node" data-id="center" data-group="all" transform="translate(780,520)">
+                    <rect class="card" width="300" height="145" rx="0" fill="#1B1917" stroke="#1B1917"
+                      stroke-width="1.5" />
+                    <rect x="86" y="16" width="128" height="22" rx="0" fill="#2E2A26" stroke="#5C564E"
+                      stroke-width="0.8" />
+                    <rect class="card" width="300" height="145" rx="10" fill="#1B1917" stroke="#1B1917"
+                      stroke-width="1.5" />
+                    <rect x="86" y="16" width="128" height="22" rx="4" fill="#2E2A26" stroke="#5C564E"
+                      stroke-width="0.8" />
+                    <text x="150" y="31" text-anchor="middle" font-size="10" font-weight="600" fill="#EDE8DD"
+                      letter-spacing="1.2">TOPIK SENTRAL</text>
+                    <text x="150" y="64" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="20"
+                      font-weight="600" fill="#F6F3EC">Kasus Dian (16 Thn)</text>
+                    <text x="150" y="88" text-anchor="middle" font-size="12" fill="#D8D1C4">“Murid Berprestasi yang
+                      Dibelenggu</text>
+                    <text x="150" y="106" text-anchor="middle" font-size="12" fill="#D8D1C4">Rasa Takut akan
+                      Kegagalan”</text>
+                    <text x="150" y="130" text-anchor="middle" font-size="10.5" font-weight="600" fill="#EDE8DD">Klik
+                      untuk latar kasus &amp; inti masalah →</text>
+                  </g>
+
+                  <!-- FIXED MINDSET -->
+                  <g class="mm-node" data-id="fixed_main" data-group="fixed" transform="translate(290,215)">
+                    <rect class="card" width="215" height="90" rx="0" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <rect class="card" width="215" height="90" rx="8" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <text x="107.5" y="34" text-anchor="middle" font-family="'Newsreader', Georgia, serif"
+                      font-size="17" font-weight="600" fill="#1B1917">Fixed Mindset</text>
+                    <text x="107.5" y="54" text-anchor="middle" font-size="11.5" font-weight="500" fill="#5C564E">Pola
+                      Pikir Tetap</text>
+                    <text x="107.5" y="73" text-anchor="middle" font-size="10.5" fill="#5C564E">Kecerdasan dianggap
+                      statis</text>
+                  </g>
+
+                  <g class="mm-node" data-id="fixed_root" data-group="fixed" transform="translate(46,74)">
+                    <rect class="card" width="196" height="82" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="196" height="82" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="26" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Akar Penyebab</text>
+                    <text x="14" y="45" font-size="11" fill="#5C564E">Julukan “si pintar” &amp;</text>
+                    <text x="14" y="61" font-size="11" fill="#5C564E">tekanan ranking 3 besar</text>
+                    <text x="14" y="74" font-size="10" font-weight="600" fill="#1B1917">Keluarga &amp; lingkungan
+                      sekolah</text>
+                  </g>
+
+                  <g class="mm-node" data-id="fixed_impact" data-group="fixed" transform="translate(295,74)">
+                    <rect class="card" width="205" height="78" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="205" height="78" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="26" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Dampak Fisik &amp; Emosi</text>
+                    <text x="14" y="45" font-size="11" fill="#5C564E">Susah tidur, sakit perut,</text>
+                    <text x="14" y="61" font-size="11" fill="#5C564E">jantung berdebar, kelelahan</text>
+                  </g>
+
+                  <g class="mm-node" data-id="fixed_debate" data-group="fixed" transform="translate(46,216)">
+                    <rect class="card" width="192" height="88" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="192" height="88" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Takut Tantangan</text>
+                    <text x="14" y="43" font-size="11" fill="#5C564E">Menolak tim debat sekolah</text>
+                    <text x="14" y="59" font-size="10.5" font-style="italic" fill="#5C564E">“Pasti mempermalukan
+                      tim</text>
+                    <text x="14" y="73" font-size="10.5" font-style="italic" fill="#5C564E">jika kita kalah.”</text>
+                  </g>
+
+                  <g class="mm-node" data-id="fixed_perf" data-group="fixed" transform="translate(46,374)">
+                    <rect class="card" width="200" height="94" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="200" height="94" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Perfeksionisme</text>
+                    <text x="14" y="43" font-size="11" fill="#5C564E">Pilih proyek paling mudah</text>
+                    <text x="14" y="59" font-size="11" fill="#5C564E">demi nilai A yang aman.</text>
+                    <text x="14" y="76" font-size="10.5" font-weight="600" fill="#1B1917">&gt;2 jam hanya untuk 1
+                      paragraf</text>
+                  </g>
+
+                  <g class="mm-node" data-id="fixed_math" data-group="fixed" transform="translate(290,374)">
+                    <rect class="card" width="215" height="94" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="215" height="94" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Gagal = Identitas Diri</text>
+                    <text x="14" y="43" font-size="11" fill="#5C564E">Nilai Matematika 85 dianggap</text>
+                    <text x="14" y="59" font-size="10.5" font-style="italic" fill="#5C564E">“Aku memang bodoh.”</text>
+                    <text x="14" y="76" font-size="10.5" font-weight="600" fill="#1B1917">Salah jawab = “cacat
+                      karakter”</text>
+                  </g>
+
+                  <!-- GROWTH MINDSET (Primary Accent Anchor) -->
+                  <g class="mm-node" data-id="growth_main" data-group="growth" transform="translate(1355,215)">
+                    <rect class="card" width="215" height="90" rx="0" fill="#9A3412" stroke="#9A3412"
+                      stroke-width="1.8" />
+                    <rect class="card" width="215" height="90" rx="8" fill="#9A3412" stroke="#9A3412"
+                      stroke-width="1.8" />
+                    <text x="107.5" y="34" text-anchor="middle" font-family="'Newsreader', Georgia, serif"
+                      font-size="17" font-weight="600" fill="#F6F3EC">Growth Mindset</text>
+                    <text x="107.5" y="54" text-anchor="middle" font-size="11.5" font-weight="500" fill="#EDE8DD">Pola
+                      Pikir Bertumbuh</text>
+                    <text x="107.5" y="73" text-anchor="middle" font-size="10.5" fill="#EDE8DD">Bisa dilatih &amp;
+                      dikembangkan</text>
+                  </g>
+
+                  <g class="mm-node" data-id="growth_prin" data-group="growth" transform="translate(1360,74)">
+                    <rect class="card" width="210" height="78" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="210" height="78" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="26" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#9A3412">Prinsip Dasar</text>
+                    <text x="14" y="45" font-size="11" fill="#5C564E">Kecerdasan tumbuh lewat</text>
+                    <text x="14" y="61" font-size="11" fill="#5C564E">usaha, latihan &amp; strategi tepat</text>
+                  </g>
+
+                  <g class="mm-node" data-id="growth_eval" data-group="growth" transform="translate(1624,132)">
+                    <rect class="card" width="194" height="92" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="194" height="92" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#9A3412">Reframing Nilai 85</text>
+                    <text x="14" y="44" font-size="11" fill="#5C564E">Bukan bukti tidak pintar,</text>
+                    <text x="14" y="60" font-size="11" fill="#5C564E">melainkan bahan evaluasi</text>
+                    <text x="14" y="76" font-size="10.5" font-weight="600" fill="#1B1917">materi yang perlu
+                      diperkuat</text>
+                  </g>
+
+                  <g class="mm-node" data-id="growth_chall" data-group="growth" transform="translate(1624,274)">
+                    <rect class="card" width="194" height="92" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="194" height="92" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#9A3412">Berani Tantangan</text>
+                    <text x="14" y="44" font-size="11" fill="#5C564E">Mengutamakan proses belajar</text>
+                    <text x="14" y="60" font-size="11" fill="#5C564E">dibanding nilai A yang aman</text>
+                    <text x="14" y="76" font-size="10.5" font-weight="600" fill="#1B1917">Siap coba hal baru
+                      (debat)</text>
+                  </g>
+
+                  <g class="mm-node" data-id="growth_proc" data-group="growth" transform="translate(1355,374)">
+                    <rect class="card" width="220" height="88" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="220" height="88" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#9A3412">Proses &gt; Hasil Akhir</text>
+                    <text x="14" y="44" font-size="11" fill="#5C564E">Kesalahan adalah bagian wajar</text>
+                    <text x="14" y="60" font-size="11" fill="#5C564E">dalam perkembangan diri,</text>
+                    <text x="14" y="75" font-size="10.5" font-weight="600" fill="#1B1917">bukan ukuran harga diri</text>
+                  </g>
+
+                  <!-- KERANGKA MAR -->
+                  <g class="mm-node" data-id="mar_main" data-group="mar" transform="translate(315,730)">
+                    <rect class="card" width="200" height="90" rx="0" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <rect class="card" width="200" height="90" rx="8" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <text x="100" y="34" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="17"
+                      font-weight="600" fill="#1B1917">Kerangka MAR</text>
+                    <text x="100" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5C564E">Mindset
+                      → Action → Result</text>
+                    <text x="100" y="73" text-anchor="middle" font-size="10.5" fill="#5C564E">Dari keyakinan ke
+                      dampak</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mar_m" data-group="mar" transform="translate(46,646)">
+                    <rect class="card" width="192" height="92" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="192" height="92" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">M · Mindset</text>
+                    <text x="14" y="44" font-size="11" fill="#5C564E">Memahami kemampuan Dian</text>
+                    <text x="14" y="60" font-size="11" fill="#5C564E">bisa bertumbuh; kesalahan</text>
+                    <text x="14" y="75" font-size="10.5" font-weight="600" fill="#1B1917">adalah ruang perbaikan
+                      diri</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mar_a" data-group="mar" transform="translate(46,800)">
+                    <rect class="card" width="200" height="114" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="200" height="114" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">A · Action (Tindakan Guru)</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">• Umpan balik konstruktif</text>
+                    <text x="14" y="62" font-size="10.8" fill="#5C564E">• Penilaian berbasis proses</text>
+                    <text x="14" y="79" font-size="10.8" fill="#5C564E">• Strategi belajar positif</text>
+                    <text x="14" y="96" font-size="10.8" fill="#5C564E">• Refleksi pembelajaran rutin</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mar_r" data-group="mar" transform="translate(310,905)">
+                    <rect class="card" width="215" height="106" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="215" height="106" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">R · Result (Dampak Nyata)</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">• Berani mencoba debat</text>
+                    <text x="14" y="62" font-size="10.8" fill="#5C564E">• Pilih topik proyek baru</text>
+                    <text x="14" y="79" font-size="10.8" fill="#5C564E">• Esai selesai tanpa buntu</text>
+                    <text x="14" y="96" font-size="10.8" font-weight="600" fill="#1B1917">• Percaya diri &amp;
+                      tangguh</text>
+                  </g>
+
+                  <!-- KERANGKA MST -->
+                  <g class="mm-node" data-id="mst_main" data-group="mst" transform="translate(1345,730)">
+                    <rect class="card" width="200" height="90" rx="0" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <rect class="card" width="200" height="90" rx="8" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <text x="100" y="34" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="17"
+                      font-weight="600" fill="#1B1917">Kerangka MST</text>
+                    <text x="100" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5C564E">Mindset
+                      · Skillset · Toolset</text>
+                    <text x="100" y="73" text-anchor="middle" font-size="10.5" fill="#5C564E">Kesiapan &amp; instrumen
+                      guru</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mst_m" data-group="mst" transform="translate(1622,646)">
+                    <rect class="card" width="196" height="92" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="196" height="92" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">M · Mindset Guru</text>
+                    <text x="14" y="44" font-size="11" fill="#5C564E">Yakin setiap murid mampu</text>
+                    <text x="14" y="60" font-size="11" fill="#5C564E">berkembang &amp; menghargai</text>
+                    <text x="14" y="75" font-size="10.5" font-weight="600" fill="#1B1917">usaha dibanding
+                      kesempurnaan</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mst_s" data-group="mst" transform="translate(1614,800)">
+                    <rect class="card" width="204" height="114" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="204" height="114" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">S · Skillset (Keterampilan)</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">• Rancang belajar sesuai kebutuhan</text>
+                    <text x="14" y="62" font-size="10.8" fill="#5C564E">• Constructive feedback</text>
+                    <text x="14" y="79" font-size="10.8" fill="#5C564E">• Kolaborasi, refleksi &amp; masalah</text>
+                    <text x="14" y="96" font-size="10.8" fill="#5C564E">• Pendampingan bertahap</text>
+                  </g>
+
+                  <g class="mm-node" data-id="mst_t" data-group="mst" transform="translate(1335,905)">
+                    <rect class="card" width="222" height="116" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="222" height="116" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="24" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">T · Toolset (5 Alat Kelas)</text>
+                    <text x="14" y="43" font-size="10.6" fill="#5C564E">1. Jurnal refleksi</text>
+                    <text x="14" y="59" font-size="10.6" fill="#5C564E">2. Umpan balik positif</text>
+                    <text x="14" y="75" font-size="10.6" fill="#5C564E">3. Pembelajaran berbasis tantangan</text>
+                    <text x="14" y="91" font-size="10.6" fill="#5C564E">4. Diskusi &amp; kolaborasi kelompok</text>
+                    <text x="14" y="107" font-size="10.6" fill="#5C564E">5. Penilaian berbasis proses</text>
+                  </g>
+
+                  <!-- PENTINGNYA DI INDONESIA -->
+                  <g class="mm-node" data-id="indo_main" data-group="indo" transform="translate(748,926)">
+                    <rect class="card" width="364" height="90" rx="0" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <rect class="card" width="364" height="90" rx="8" fill="#F6F3EC" stroke="#1B1917"
+                      stroke-width="1.8" />
+                    <text x="182" y="34" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="17"
+                      font-weight="600" fill="#1B1917">Pendidikan di Indonesia</text>
+                    <text x="182" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5C564E">Mengapa
+                      Growth Mindset Mendesak Diterapkan?</text>
+                    <text x="182" y="73" text-anchor="middle" font-size="10.5" fill="#5C564E">Dari budaya nilai &amp;
+                      ranking menuju pembelajaran bermakna</text>
+                  </g>
+
+                  <g class="mm-node" data-id="indo_culture" data-group="indo" transform="translate(566,1064)">
+                    <rect class="card" width="224" height="114" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="224" height="114" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Ubah Budaya Ranking</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">Menghapus stigma label “pintar”</text>
+                    <text x="14" y="61" font-size="10.8" fill="#5C564E">vs “bodoh” di sekolah &amp; rumah.</text>
+                    <text x="14" y="80" font-size="10.5" font-weight="600" fill="#1B1917">Ciptakan ruang kelas
+                      yang</text>
+                    <text x="14" y="95" font-size="10.5" font-weight="600" fill="#1B1917">aman untuk mencoba &amp;
+                      salah</text>
+                  </g>
+
+                  <g class="mm-node" data-id="indo_curr" data-group="indo" transform="translate(814,1064)">
+                    <rect class="card" width="232" height="114" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="232" height="114" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Selaras Kurikulum Merdeka</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">Mendukung Profil Pelajar</text>
+                    <text x="14" y="61" font-size="10.8" fill="#5C564E">Pancasila (kritis, mandiri, kreatif).</text>
+                    <text x="14" y="80" font-size="10.5" font-weight="600" fill="#1B1917">Asesmen formatif, revisi
+                      bertahap</text>
+                    <text x="14" y="95" font-size="10.5" font-weight="600" fill="#1B1917">&amp; pembelajaran
+                      berdiferensiasi</text>
+                  </g>
+
+                  <g class="mm-node" data-id="indo_well" data-group="indo" transform="translate(1070,1064)">
+                    <rect class="card" width="224" height="114" rx="0" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <rect class="card" width="224" height="114" rx="7" fill="#F6F3EC" stroke="#D8D1C4"
+                      stroke-width="1.2" />
+                    <text x="14" y="25" font-family="'Newsreader', Georgia, serif" font-size="13.5" font-weight="600"
+                      fill="#1B1917">Well-Being &amp; Abad 21</text>
+                    <text x="14" y="45" font-size="10.8" fill="#5C564E">Mengurangi kecemasan ujian</text>
+                    <text x="14" y="61" font-size="10.8" fill="#5C564E">&amp; tekanan perfeksionisme murid.</text>
+                    <text x="14" y="80" font-size="10.5" font-weight="600" fill="#1B1917">Membangun resiliensi &amp;
+                      mental</text>
+                    <text x="14" y="95" font-size="10.5" font-weight="600" fill="#1B1917">pembelajar sepanjang
+                      hayat</text>
+                  </g>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Editorial Detail Panel -->
+            <aside class="drawer closed" id="drawer" aria-live="polite">
+              <div class="drawer-header">
+                <div>
+                  <span class="drawer-cat" id="drawer-cat">Kategori</span>
+                  <h3 class="drawer-title" id="drawer-title">Judul Simpul</h3>
+                </div>
+                <button class="drawer-close" id="drawer-close" type="button" aria-label="Tutup detail">×</button>
+              </div>
+              <div class="drawer-body" id="drawer-body"></div>
+            </aside>
+          </div>
+
+          <div class="map-legend">
+            <div class="legend-items">
+              <span class="legend-item"><span class="line-solid"></span>Hierarki konsep</span>
+              <span class="legend-item"><span class="line-dash"></span>Transformasi &amp; keterkaitan</span>
+            </div>
+            <span>Geser kanvas untuk navigasi · Scroll untuk zoom · Klik simpul untuk detail &amp; contoh</span>
+          </div>
+
+          <div class="page-pager">
+            <a class="pager-link" href="#beranda" data-go-page="beranda">← Kembali ke Beranda</a>
+            <a class="pager-link next" href="#kerangka-analisis" data-go-page="kerangka-analisis">Selanjutnya: Kerangka
+              Analisis →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HALAMAN 3: KERANGKA ANALISIS -->
+    <div class="page-view" id="page-kerangka-analisis" data-page="kerangka-analisis">
+      <section class="analysis-section" style="border-bottom:none;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="kicker">Bagian 02 · Sintesis Terstruktur</div>
+              <h2>Lima Pilar Analisis Kasus</h2>
+            </div>
+            <p>Ringkasan terurut dari akar persoalan hingga implementasi kelas dan relevansinya dalam kebijakan
+              pendidikan nasional.</p>
+          </div>
+
+          <div class="numbered-list">
+            <article class="numbered-row">
+              <div class="row-num">01</div>
+              <div class="row-title">
+                <h3>Fixed Mindset</h3>
+                <span>Diagnosis Pola Pikir Tetap</span>
+              </div>
+              <div class="row-body">
+                <ul>
+                  <li><strong>Akar penyebab:</strong> Lingkungan keluarga dan sekolah terlalu menekankan prestasi
+                    akademik, peringkat 3 besar, serta julukan “si pintar”.</li>
+                  <li><strong>Menghindari tantangan &amp; risiko:</strong> Menolak tim debat karena takut kalah dan
+                    memilih topik proyek termudah demi menjaga nilai A.</li>
+                  <li><strong>Perfeksionisme &amp; identitas:</strong> Menghabiskan lebih dari 2 jam untuk menyusun 1
+                    paragraf esai dan menganggap nilai Matematika 85 sebagai bukti “bodoh”.</li>
+                  <li><strong>Dampak fisik:</strong> Susah tidur, sakit perut, jantung berdebar sebelum ujian, serta
+                    kelelahan mental.</li>
+                </ul>
+                <a class="row-jump" href="#peta-konsep" data-go-page="peta-konsep" data-go-filter="fixed">Lihat cabang
+                  di Peta Konsep →</a>
+              </div>
+            </article>
+
+            <article class="numbered-row">
+              <div class="row-num">02</div>
+              <div class="row-title">
+                <h3>Growth Mindset</h3>
+                <span>Solusi Perubahan Cara Pandang</span>
+              </div>
+              <div class="row-body">
+                <ul>
+                  <li><strong>Kemampuan dapat berkembang:</strong> Kecerdasan tidak bersifat statis, melainkan tumbuh
+                    melalui usaha, latihan, strategi tepat, dan kemauan belajar.</li>
+                  <li><strong>Kesalahan sebagai umpan balik:</strong> Kegagalan bukan cacat karakter, melainkan petunjuk
+                    bagian mana yang perlu diperbaiki.</li>
+                  <li><strong>Orientasi proses:</strong> Fokus belajar digeser dari mempertahankan label “si pintar”
+                    menuju kemajuan diri dari waktu ke waktu.</li>
+                </ul>
+                <a class="row-jump" href="#peta-konsep" data-go-page="peta-konsep" data-go-filter="growth">Lihat cabang
+                  di Peta Konsep →</a>
+              </div>
+            </article>
+
+            <article class="numbered-row">
+              <div class="row-num">03</div>
+              <div class="row-title">
+                <h3>Kerangka MAR</h3>
+                <span>Mindset · Action · Result</span>
+              </div>
+              <div class="row-body">
+                <ul>
+                  <li><strong>Mindset:</strong> Guru dan Dian memandang kesalahan sebagai bagian wajar dari proses
+                    belajar.</li>
+                  <li><strong>Action (Tindakan Guru):</strong> Memberikan umpan balik konstruktif, menerapkan penilaian
+                    berbasis proses, mendorong strategi belajar positif, dan membiasakan refleksi pembelajaran.</li>
+                  <li><strong>Result (Dampak):</strong> Dian berani mencoba debat, memilih topik proyek baru,
+                    menuntaskan esai tanpa terjebak perfeksionisme, dan kecemasan ujian menurun.</li>
+                </ul>
+                <a class="row-jump" href="#peta-konsep" data-go-page="peta-konsep" data-go-filter="mar">Lihat cabang di
+                  Peta Konsep →</a>
+              </div>
+            </article>
+
+            <article class="numbered-row">
+              <div class="row-num">04</div>
+              <div class="row-title">
+                <h3>Kerangka MST</h3>
+                <span>Mindset · Skillset · Toolset</span>
+              </div>
+              <div class="row-body">
+                <ul>
+                  <li><strong>Mindset Guru:</strong> Meyakini setiap murid mampu bertumbuh dan menghargai usaha di atas
+                    kesempurnaan instan.</li>
+                  <li><strong>Skillset Guru:</strong> Merancang pembelajaran sesuai kebutuhan murid, memberi
+                    <em>constructive feedback</em>, memfasilitasi kolaborasi-refleksi, serta mendampingi tantangan
+                    secara bertahap.</li>
+                  <li><strong>Toolset (5 Alat Kelas):</strong> Jurnal refleksi, umpan balik positif, pembelajaran
+                    berbasis tantangan, diskusi kelompok, dan penilaian berbasis proses.</li>
+                </ul>
+                <a class="row-jump" href="#peta-konsep" data-go-page="peta-konsep" data-go-filter="mst">Lihat cabang di
+                  Peta Konsep →</a>
+              </div>
+            </article>
+
+            <article class="numbered-row">
+              <div class="row-num">05</div>
+              <div class="row-title">
+                <h3>Pendidikan Indonesia</h3>
+                <span>Urgensi &amp; Praktik Kontekstual</span>
+              </div>
+              <div class="row-body">
+                <ul>
+                  <li><strong>Mengubah budaya nilai &amp; ranking:</strong> Mengganti pelabelan “si pintar” vs “si
+                    bodoh” menjadi ruang kelas yang aman untuk mencoba dan berbuat salah.</li>
+                  <li><strong>Selaras Kurikulum Merdeka:</strong> Memperkuat dimensi Profil Pelajar Pancasila (bernalar
+                    kritis, mandiri, kreatif), asesmen formatif, serta pembelajaran berdiferensiasi.</li>
+                  <li><strong>Kesehatan mental murid:</strong> Mencegah tekanan kecemasan dini pada remaja sekaligus
+                    menumbuhkan daya tahan pembelajar sepanjang hayat.</li>
+                </ul>
+                <a class="row-jump" href="#peta-konsep" data-go-page="peta-konsep" data-go-filter="indo">Lihat cabang di
+                  Peta Konsep →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="page-pager">
+            <a class="pager-link" href="#peta-konsep" data-go-page="peta-konsep">← Sebelumnya: Peta Konsep</a>
+            <a class="pager-link next" href="#studi-kasus" data-go-page="studi-kasus">Selanjutnya: Studi Kasus →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HALAMAN 4: STUDI KASUS -->
+    <div class="page-view" id="page-studi-kasus" data-page="studi-kasus">
+      <section class="case-section" style="border-bottom:none;">
+        <div class="container">
+          <div class="case-grid">
+            <div>
+              <div class="kicker">Bagian 03 · Potret Kasus 1.C</div>
+              <h2>Ketika ujian dimaknai sebagai vonis atas harga diri.</h2>
+              <blockquote class="case-quote">“Baginya, ujian bukanlah tes pengetahuan, namun tes atas dirinya sendiri.”
+              </blockquote>
+              <p class="case-note">Pada usia 16 tahun, beban menjaga citra peringkat tiga besar membuat Dian menyamakan
+                kesalahan akademik dengan kegagalan pribadi.</p>
+
+              <div class="case-evidence">
+                <div class="evidence-item">
+                  <strong>Tim Debat</strong>
+                  <span>Menolak bergabung karena khawatir “mempermalukan tim jika kita kalah”.</span>
+                </div>
+                <div class="evidence-item">
+                  <strong>Tugas Proyek</strong>
+                  <span>Memilih topik termudah demi nilai A yang aman dibanding risiko nilai B.</span>
+                </div>
+                <div class="evidence-item">
+                  <strong>Menulis Esai</strong>
+                  <span>Menghabiskan lebih dari dua jam untuk satu paragraf karena terus meragukan pilihan kata.</span>
+                </div>
+                <div class="evidence-item">
+                  <strong>Matematika 85</strong>
+                  <span>Menilai skor 85 (tertinggi 90) sebagai bukti “Aku memang bodoh matematika”.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="shift-box">
+              <div class="kicker">Intervensi Pedagogis Guru</div>
+              <h3>Pergeseran cara pandang &amp; praktik kelas</h3>
+              <table class="shift-table">
+                <thead>
+                  <tr>
+                    <th>Respons Pola Tetap</th>
+                    <th>Pendekatan Growth Mindset</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Menilai skor 85 sebagai tanda ketidakmampuan diri.</td>
+                    <td>Memakai 15 poin yang meleset sebagai peta materi yang perlu diperkuat.</td>
+                  </tr>
+                  <tr>
+                    <td>Menunda draf pertama karena menuntut hasil sempurna.</td>
+                    <td>Menulis draf awal terlebih dahulu lalu memperbaikinya lewat revisi bertahap.</td>
+                  </tr>
+                  <tr>
+                    <td>Memuji hasil akhir dan predikat “anak pintar”.</td>
+                    <td>Mengapresiasi strategi belajar, ketekunan, dan kemajuan proses siswa.</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="teacher-quote">
+                <span class="kicker" style="margin-bottom:0;">Contoh Umpan Balik Positif di Kelas</span>
+                <p>“Tidak apa-apa jika jawabanmu belum tepat, mari kita pelajari kembali.”</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-pager">
+            <a class="pager-link" href="#kerangka-analisis" data-go-page="kerangka-analisis">← Sebelumnya: Kerangka
+              Analisis</a>
+            <a class="pager-link next" href="#anggota" data-go-page="anggota">Selanjutnya: Kelompok 5 →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HALAMAN 5: KELOMPOK 5 -->
+    <div class="page-view" id="page-anggota" data-page="anggota">
+      <section class="anggota-section">
+        <div class="container">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="kicker">Bagian 04 · Identitas Penyusun</div>
+              <h2>Kelompok 5 &amp; Sumber Dokumen</h2>
+            </div>
+            <p>Daftar anggota tim penyusun analisis Kasus 1.C beserta keterangan mata kuliah dan dokumen rujukan.</p>
+          </div>
+
+          <div class="footer-grid">
+            <div class="footer-meta">
+              <div class="kicker">Kolofon Akademik</div>
+              <h3>Pola Pikir Bertumbuh (<em>Growth Mindset</em>)</h3>
+              <p><strong>Mata Kuliah:</strong> Pola Pikir Bertumbuh dalam Pembelajaran</p>
+              <p><strong>Kasus:</strong> Kasus 1.C — Murid Berprestasi yang Dibelenggu Rasa Takut akan Kegagalan (Dian,
+                16 tahun)</p>
+              <p><strong>Dokumen Sumber:</strong> KELOMPOK 5_1C KASUS DIAN.docx</p>
+            </div>
+
+            <div class="member-table" aria-label="Daftar anggota Kelompok 5">
+              <div class="member-row"><span>1. Anung Wahyu Asmoro</span><span class="member-nim">2601610009</span></div>
+              <div class="member-row"><span>2. Ahmad Jibril Habil Al Azra</span><span
+                  class="member-nim">2601610015</span></div>
+              <div class="member-row"><span>3. Ika Vebrianti</span><span class="member-nim">2601610018</span></div>
+              <div class="member-row"><span>4. Akhmat Safiudin Ismail</span><span class="member-nim">2601620005</span>
+              </div>
+              <div class="member-row"><span>5. Iftikhoor Dwi Ambarwati</span><span class="member-nim">2601630005</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-pager">
+            <a class="pager-link" href="#studi-kasus" data-go-page="studi-kasus">← Sebelumnya: Studi Kasus</a>
+            <a class="pager-link next" href="#beranda" data-go-page="beranda">Kembali ke Beranda →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="colophon-bar">
+    <div class="container colophon-inner">
+      <span>Kelompok 5 · Kasus Dian (16 Thn) · Pola Pikir Bertumbuh dalam Pembelajaran</span>
+      <a class="colophon-link" href="#anggota" data-go-page="anggota">Lihat Anggota Kelompok 5</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    const NODE_DATA = {
+      center: {
+        cat: 'Topik Sentral',
+        title: 'Kasus Dian: Murid Berprestasi yang Dibelenggu Rasa Takut akan Kegagalan',
+        desc: 'Dian (16 tahun) selalu meraih peringkat 3 besar sejak SD dan dijuluki “si pintar” oleh keluarga, guru, serta teman-temannya. Namun, pola pikir tetap (fixed mindset) dan perfeksionisme berlebihan membuatnya takut gagal, menghindari tantangan baru, serta mengalami tekanan emosional dan gejala fisik sebelum ujian.',
+        quote: 'Baginya, ujian bukanlah tes pengetahuan, namun tes atas dirinya sendiri.',
+        points: [
+          'Inti masalah: Fixed mindset dan perfeksionisme berlebihan.',
+          'Penghambat utama: Takut gagal, menghindari risiko, dan terlalu berorientasi pada hasil sempurna.',
+          'Peta ini menghubungkan akar masalah dengan solusi Growth Mindset, kerangka MAR, MST, dan relevansinya bagi pendidikan Indonesia.'
+        ],
+        tip: 'Gunakan tombol filter di atas kanvas untuk menyorot masing-masing kerangka, atau klik setiap simpul untuk membaca bukti kutipan dari hasil diskusi Kelompok 5.'
+      },
+      fixed_main: {
+        cat: '01 · Fixed Mindset',
+        title: 'Pola Pikir Tetap (Fixed Mindset)',
+        desc: 'Keyakinan bahwa kemampuan dan kecerdasan seseorang bersifat tetap (statis), sehingga kesalahan dan kegagalan dianggap sebagai bukti ketidakmampuan diri.',
+        points: [
+          'Berfokus pada pembuktian kemampuan (“tampak pintar”), bukan proses belajar.',
+          'Sangat sensitif terhadap evaluasi dan membandingkan diri dengan nilai tertinggi.',
+          'Dalam kasus Dian, memunculkan perilaku menghindar, menunda, dan kecemasan tinggi.'
+        ]
+      },
+      fixed_root: {
+        cat: 'Fixed Mindset · Penyebab',
+        title: 'Akar Penyebab Pola Pikir Dian',
+        desc: 'Pola pikir Dian terbentuk dari lingkungan keluarga dan sekolah yang terlalu menekankan prestasi akademik sebagai satu-satunya ukuran keberhasilan dan kecerdasan.',
+        points: [
+          'Kebiasaan meraih peringkat 3 besar sejak SD membuatnya merasa wajib terus sempurna.',
+          'Julukan “si pintar” menciptakan beban menjaga citra di mata orang tua, guru, dan teman.',
+          'Minim ruang aman untuk gagal dan bereksperimen tanpa takut dihakimi.'
+        ]
+      },
+      fixed_impact: {
+        cat: 'Fixed Mindset · Dampak',
+        title: 'Dampak Psikofisik & Produktivitas',
+        desc: 'Tekanan yang diberikan Dian kepada dirinya sendiri jauh lebih besar daripada tekanan ujian itu sendiri.',
+        points: [
+          'Gejala fisik sebelum ujian: susah tidur, sakit perut, dan jantung berdebar.',
+          'Kelelahan mental dan penurunan produktivitas saat menulis esai.',
+          'Kehilangan kesempatan berkembang karena selalu memilih zona nyaman.'
+        ]
+      },
+      fixed_debate: {
+        cat: 'Bukti Kasus Dian · 1',
+        title: 'Takut Menghadapi Tantangan (Debat)',
+        desc: 'Dian menolak bergabung dengan tim debat sekolah meskipun sebenarnya sangat tertarik, semata-mata karena belum pernah ikut lomba debat sebelumnya.',
+        quote: '“Aku pasti akan mempermalukan tim jika kita kalah. Lebih baik aku tak usah ikut daripada mengecewakan.”',
+        points: [
+          'Lebih memilih menghindari pengalaman baru daripada mengambil risiko gagal.',
+          'Mengaitkan kekalahan lomba dengan rasa malu di hadapan tim.'
+        ]
+      },
+      fixed_perf: {
+        cat: 'Bukti Kasus Dian · 2',
+        title: 'Perfeksionisme & Menghindari Risiko',
+        desc: 'Dua perilaku nyata saat menghadapi tugas berbasis proyek dan menulis esai:',
+        points: [
+          'Proyek: selalu memilih topik termudah yang sudah dikuasai demi nilai A yang aman dibanding risiko nilai B yang mengajarkan hal baru.',
+          'Menulis esai: menunda memulai kalimat pertama, menghabiskan lebih dari 2 jam hanya untuk menyusun 1 paragraf karena terus mengedit dan meragukan pilihan kata.'
+        ]
+      },
+      fixed_math: {
+        cat: 'Bukti Kasus Dian · 3',
+        title: 'Menganggap Kegagalan = Identitas Diri',
+        desc: 'Satu nilai di bawah ekspektasi atau kesalahan kecil saat menjawab pertanyaan langsung dimaknai sebagai kegagalan karakter.',
+        quote: '“Aku memang bodoh matematika. Aku tidak cukup pintar.”',
+        points: [
+          'Mendapat nilai 85 (tertinggi 90) dianggap sebagai bukti ketidakmampuan.',
+          'Salah menjawab pertanyaan guru dianggap sebagai “cacat karakter” dan bukti bahwa dirinya gagal.'
+        ]
+      },
+      growth_main: {
+        cat: '02 · Growth Mindset',
+        title: 'Pola Pikir Bertumbuh (Growth Mindset)',
+        desc: 'Keyakinan bahwa kecerdasan dan kemampuan dapat dikembangkan secara bertahap melalui usaha, latihan, strategi belajar yang tepat, dan kemauan untuk belajar dari kesalahan.',
+        points: [
+          'Tantangan dilihat sebagai kesempatan bertumbuh, bukan ancaman terhadap citra diri.',
+          'Kesalahan berfungsi sebagai informasi atau umpan balik untuk perbaikan.',
+          'Menggeser fokus Dian dari “nilai sempurna” menjadi “kemajuan proses belajar”.'
+        ]
+      },
+      growth_prin: {
+        cat: 'Growth Mindset · Prinsip',
+        title: 'Prinsip Dasar Perubahan Cara Berpikir',
+        desc: 'Guru membantu Dian menyadari bahwa tidak ada kemampuan yang terkunci permanen sejak lahir.',
+        points: [
+          'Usaha + strategi tepat + latihan terarah → peningkatan kompetensi.',
+          'Umpan balik membantu mengenali celah pemahaman tanpa menghakimi pribadi siswa.',
+          'Keberanian mencoba hal baru jauh lebih bernilai daripada nilai tinggi di zona nyaman.'
+        ]
+      },
+      growth_eval: {
+        cat: 'Contoh Konkret · Kasus Dian',
+        title: 'Reframing Nilai Matematika 85',
+        desc: 'Mengubah cara pandang terhadap nilai ujian Matematika yang sebelumnya membuat Dian putus asa.',
+        quote: 'Dari “Aku bodoh matematika” → “Nilai 85 menunjukkan bagian mana yang sudah aku kuasai dan materi mana yang masih perlu aku pelajari.”',
+        tip: 'Contoh kalimat guru di kelas: “Skor 85 ini sudah bagus! Mari kita lihat 15 poin yang meleset sebagai peta belajar untuk pertemuan berikutnya.”'
+      },
+      growth_chall: {
+        cat: 'Contoh Konkret · Kasus Dian',
+        title: 'Berani Mengambil Tantangan Baru',
+        desc: 'Mendorong Dian keluar dari zona nyaman secara bertahap agar terbiasa belajar hal baru.',
+        points: [
+          'Mencoba bergabung dengan sesi latihan debat tanpa beban harus langsung menang.',
+          'Memilih topik proyek yang menantang dan belum dikuasai dengan pendampingan guru.',
+          'Menulis draf esai pertama tanpa diedit dulu, baru diperbaiki di tahap revisi.'
+        ]
+      },
+      growth_proc: {
+        cat: 'Growth Mindset · Orientasi',
+        title: 'Menghargai Proses di Atas Hasil Akhir',
+        desc: 'Menumbuhkan kesadaran bahwa kualitas belajar diukur dari kemajuan diri sendiri dibanding kondisi sebelumnya, bukan semata-mata mengalahkan teman.',
+        points: [
+          'Memisahkan nilai tugas dari harga diri atau karakter siswa.',
+          'Merayakan progres kecil (misalnya berhasil menulis 3 paragraf esai tepat waktu).'
+        ]
+      },
+      mar_main: {
+        cat: '03 · Kerangka MAR',
+        title: 'Kerangka Mindset – Action – Result (MAR)',
+        desc: 'Menjelaskan hubungan sebab-akibat berantai: perubahan cara pandang (Mindset) mengarahkan tindakan nyata guru (Action) yang pada akhirnya menghasilkan perubahan perilaku dan hasil belajar siswa (Result).',
+        points: [
+          'Mindset → menentukan bagaimana guru memaknai kesalahan Dian.',
+          'Action → strategi konkret yang dilakukan guru di kelas.',
+          'Result → perubahan keberanian, ketangguhan, dan produktivitas Dian.'
+        ]
+      },
+      mar_m: {
+        cat: 'MAR · Mindset',
+        title: 'M — Mindset (Landasan Berpikir)',
+        desc: 'Pergeseran pola pikir dari “kemampuan Dian sudah tetap” menjadi “Dian mampu berkembang bila diberi ruang aman, strategi, dan umpan balik yang membangun”.'
+      },
+      mar_a: {
+        cat: 'MAR · Action',
+        title: 'A — Action (4 Tindakan Nyata Guru)',
+        desc: 'Langkah konkret dari hasil diskusi Kelompok 5 berdasarkan pemahaman atas mindset Dian:',
+        points: [
+          'Memberikan umpan balik konstruktif: mengapresiasi usaha dan strategi belajar serta menunjukkan bagian yang bisa diperbaiki.',
+          'Menerapkan penilaian berbasis proses: menilai usaha, ketekunan, perkembangan, dan revisi—bukan hanya skor akhir.',
+          'Mendorong strategi belajar positif: membimbing Dian berani mencoba, tidak mudah menyerah, dan mengevaluasi kesalahan.',
+          'Melakukan refleksi pembelajaran: mengajak Dian mengenali kesulitan dan menentukan strategi belajar berikutnya.'
+        ]
+      },
+      mar_r: {
+        cat: 'MAR · Result',
+        title: 'R — Result (Dampak & Perubahan)',
+        desc: 'Perubahan yang dituju ketika tindakan berbasis growth mindset dijalankan secara konsisten:',
+        points: [
+          'Dian berani mencoba hal baru (mengikuti kegiatan debat atau topik proyek menantang).',
+          'Produktivitas menulis esai membaik karena berani membuat draf awal tanpa perfeksionisme.',
+          'Kecemasan menjelang ujian berkurang; nilai 85 menjadi bahan evaluasi yang sehat.',
+          'Tumbuhnya kepercayaan diri yang berakar pada usaha, bukan sekadar label “si pintar”.'
+        ]
+      },
+      mst_main: {
+        cat: '04 · Kerangka MST',
+        title: 'Kerangka Mindset – Skillset – Toolset (MST)',
+        desc: 'Menjelaskan kesiapan menyeluruh seorang guru: pola pikir bertumbuh (Mindset) perlu ditopang keterampilan pedagogis (Skillset) dan alat atau pendekatan praktis di kelas (Toolset).'
+      },
+      mst_m: {
+        cat: 'MST · Mindset Guru',
+        title: 'M — Mindset Guru',
+        desc: 'Guru percaya bahwa setiap peserta didik dapat berkembang, tidak melabeli siswa sebagai “pintar” atau “kurang”, dan memosisikan kesalahan sebagai momen belajar bersama.'
+      },
+      mst_s: {
+        cat: 'MST · Skillset',
+        title: 'S — Skillset (Keterampilan Guru)',
+        desc: 'Keterampilan yang perlu dimiliki guru agar mampu mendampingi Dian:',
+        points: [
+          'Merancang dan melaksanakan pembelajaran sesuai kebutuhan peserta didik.',
+          'Memberikan umpan balik yang membangun (constructive feedback).',
+          'Merancang aktivitas yang mendorong kolaborasi, refleksi, dan pemecahan masalah.',
+          'Mendampingi siswa mengambil tantangan bertahap (debat, proyek baru, menuntaskan tugas tanpa harus sempurna).'
+        ]
+      },
+      mst_t: {
+        cat: 'MST · Toolset',
+        title: 'T — Toolset (5 Alat/Pendekatan di Kelas)',
+        desc: 'Perangkat praktis yang dapat langsung diterapkan di kelas:',
+        points: [
+          'Jurnal refleksi: Dian menuliskan pengalaman belajar, kesulitan, dan pencapaian untuk melihat progres diri.',
+          'Umpan balik positif: apresiasi usaha dengan kalimat suportif.',
+          'Pembelajaran berbasis tantangan: soal atau tugas dengan tingkat kesulitan bertahap.',
+          'Diskusi dan kolaborasi kelompok: melatih keberanian berpendapat dan menghargai perbedaan jawaban.',
+          'Penilaian berbasis proses: mengapresiasi perbaikan draf esai meski belum sempurna.'
+        ],
+        quote: '“Tidak apa-apa jika jawabanmu belum tepat, mari kita pelajari kembali.”'
+      },
+      indo_main: {
+        cat: '05 · Pendidikan di Indonesia',
+        title: 'Pentingnya Growth Mindset dalam Pendidikan di Indonesia',
+        desc: 'Kasus Dian mencerminkan realitas yang kerap terjadi di sekolah-sekolah Indonesia: tingginya tekanan nilai, budaya ranking, dan rasa takut salah di kelas. Menerapkan growth mindset menjadi kunci untuk membentuk ekosistem belajar yang sehat.'
+      },
+      indo_culture: {
+        cat: 'Konteks Indonesia · Budaya Sekolah',
+        title: 'Mengubah Budaya Ranking ke Budaya Aman Mencoba',
+        desc: 'Di banyak lingkungan keluarga dan sekolah Indonesia, label “anak pintar/juara kelas” sering membuat murid takut turun peringkat.',
+        points: [
+          'Membangun budaya safe-to-fail di kelas agar siswa berani angkat tangan dan bertanya.',
+          'Mengedukasi orang tua agar memuji usaha dan strategi belajar, bukan hanya angka rapor.',
+          'Mendorong kolaborasi antar siswa dibanding persaingan tidak sehat.'
+        ]
+      },
+      indo_curr: {
+        cat: 'Konteks Indonesia · Kurikulum',
+        title: 'Selaras dengan Kurikulum Merdeka & Profil Pelajar Pancasila',
+        desc: 'Prinsip growth mindset memperkuat arah transformasi pendidikan nasional:',
+        points: [
+          'Mendukung dimensi Profil Pelajar Pancasila: bernalar kritis, mandiri, dan kreatif.',
+          'Sejalan dengan asesmen formatif yang menekankan umpan balik untuk perbaikan proses.',
+          'Memungkinkan pembelajaran berdiferensiasi sesuai tingkat kesiapan dan tantangan tiap murid.'
+        ],
+        tip: 'Contoh praktik mengajar: gunakan rubrik bertahap (draf → umpan balik → revisi) pada tugas proyek atau esai agar murid menghargai perkembangan.'
+      },
+      indo_well: {
+        cat: 'Konteks Indonesia · Masa Depan',
+        title: 'Kesehatan Mental (Well-Being) & Daya Tahan Abad 21',
+        desc: 'Tekanan akademik yang tidak sehat dapat memicu kecemasan dini pada remaja seperti yang dialami Dian.',
+        points: [
+          'Mengurangi gejala stres akademik (susah tidur, sakit perut, jantung berdebar sebelum ujian).',
+          'Menumbuhkan resiliensi (daya lenting) saat menghadapi perubahan dan ketidakpastian.',
+          'Melahirkan pembelajar sepanjang hayat yang adaptif di perguruan tinggi dan dunia kerja.'
+        ]
+      }
+    };
+
+    let scale = 1, tx = 0, ty = 0;
+    let isDragging = false, startX = 0, startY = 0, moved = false;
+
+    const viewport = document.getElementById('map-viewport');
+    const svg = document.getElementById('mindmap-svg');
+    const zoomReadout = document.getElementById('zoom-readout');
+    const drawer = document.getElementById('drawer');
+    const drawerCat = document.getElementById('drawer-cat');
+    const drawerTitle = document.getElementById('drawer-title');
+    const drawerBody = document.getElementById('drawer-body');
+    const toast = document.getElementById('toast');
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    function applyTransform() {
+      const target = document.getElementById('svg-root-g');
+      if (target) {
+        target.setAttribute('transform', `translate(${tx} ${ty}) scale(${scale})`);
+      }
+      zoomReadout.textContent = Math.round(scale * 100) + '%';
+    }
+
+    // Wrap layers into one transformable group for pan/zoom
+    const rootG = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    rootG.setAttribute('id', 'svg-root-g');
+    const toMove = [];
+    for (const el of Array.from(svg.children)) {
+      if (el.tagName.toLowerCase() !== 'defs') toMove.push(el);
+    }
+    for (const el of toMove) rootG.appendChild(el);
+    svg.appendChild(rootG);
+
+    function resetFit() {
+      scale = 1; tx = 0; ty = 0;
+      applyTransform();
+    }
+
+    function zoomBy(factor, cx = 930, cy = 620) {
+      const next = Math.min(2.4, Math.max(0.55, scale * factor));
+      const ratio = next / scale;
+      tx = cx - ratio * (cx - tx);
+      ty = cy - ratio * (cy - ty);
+      scale = next;
+      applyTransform();
+    }
+
+    document.getElementById('zoom-in').addEventListener('click', () => zoomBy(1.2));
+    document.getElementById('zoom-out').addEventListener('click', () => zoomBy(0.83));
+    document.getElementById('zoom-fit').addEventListener('click', resetFit);
+
+    viewport.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const pt = svg.createSVGPoint();
+      pt.x = e.clientX; pt.y = e.clientY;
+      const svgP = pt.matrixTransform(svg.getScreenCTM().inverse());
+      zoomBy(e.deltaY < 0 ? 1.12 : 0.89, svgP.x, svgP.y);
+    }, { passive: false });
+
+    viewport.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true; moved = false;
+      startX = e.clientX; startY = e.clientY;
+    });
+
+    viewport.addEventListener('pointermove', (e) => {
+      if (!isDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (!moved && (Math.abs(dx) > 3 || Math.abs(dy) > 3)) {
+        moved = true;
+        try { viewport.setPointerCapture(e.pointerId); } catch (_) { }
+      }
+      if (!moved) return;
+      const rect = svg.getBoundingClientRect();
+      const scaleX = 1860 / Math.max(rect.width, 1);
+      const scaleY = 1300 / Math.max(rect.height, 1);
+      const viewScale = Math.max(scaleX, scaleY);
+      tx += dx * viewScale;
+      ty += dy * viewScale;
+      startX = e.clientX; startY = e.clientY;
+      applyTransform();
+    });
+
+    function endDrag(e) {
+      isDragging = false;
+      try {
+        if (viewport.hasPointerCapture(e.pointerId)) {
+          viewport.releasePointerCapture(e.pointerId);
+        }
+      } catch (_) { }
+    }
+
+    viewport.addEventListener('pointerup', endDrag);
+    viewport.addEventListener('pointercancel', endDrag);
+
+    function openNode(id) {
+      const data = NODE_DATA[id];
+      if (!data) return;
+      document.querySelectorAll('.mm-node').forEach(n => {
+        n.classList.toggle('selected', n.dataset.id === id);
+      });
+      drawerCat.textContent = data.cat;
+      drawerTitle.textContent = data.title;
+
+      let html = '';
+      if (data.desc) {
+        html += `<div class="drawer-section"><p>${data.desc}</p></div>`;
+      }
+      if (data.quote) {
+        html += `<div class="drawer-section"><h4>Kutipan / Contoh Kalimat</h4><div class="drawer-quote">${data.quote}</div></div>`;
+      }
+      if (data.points && data.points.length) {
+        html += `<div class="drawer-section"><h4>Poin Utama</h4><ul class="drawer-list">${data.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`;
+      }
+      if (data.tip) {
+        html += `<div class="drawer-tip"><strong>Praktik Mengajar:</strong> ${data.tip}</div>`;
+      }
+      drawerBody.innerHTML = html;
+      drawer.classList.remove('closed');
+    }
+
+    function closeDrawer() {
+      drawer.classList.add('closed');
+      document.querySelectorAll('.mm-node').forEach(n => n.classList.remove('selected'));
+    }
+
+    document.querySelectorAll('.mm-node').forEach(node => {
+      node.addEventListener('click', (e) => {
+        if (moved) return;
+        e.stopPropagation();
+        openNode(node.dataset.id);
+      });
+    });
+
+    document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !drawer.classList.contains('closed')) {
+        closeDrawer();
+      }
+    });
+
+    function applyFilter(filter) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === filter);
+      });
+      document.querySelectorAll('.mm-node').forEach(node => {
+        const g = node.dataset.group;
+        const show = filter === 'all' || g === 'all' || g === filter;
+        node.classList.toggle('dimmed', !show);
+      });
+      document.querySelectorAll('.mm-edge').forEach(edge => {
+        const gs = (edge.dataset.groups || '').split(/\s+/);
+        const show = filter === 'all' || gs.includes(filter);
+        edge.classList.toggle('dimmed', !show);
+      });
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+    });
+
+    // Page routing (each topic is a separate single-focus page)
+    const VALID_PAGES = ['beranda', 'peta-konsep', 'kerangka-analisis', 'studi-kasus', 'anggota'];
+
+    function showPage(pageId, filterOption, skipHistory) {
+      const targetPage = VALID_PAGES.includes(pageId) ? pageId : 'beranda';
+
+      document.querySelectorAll('.page-view').forEach(view => {
+        const isTarget = view.dataset.page === targetPage;
+        view.classList.remove('is-entering');
+        view.classList.toggle('active', isTarget);
+        view.hidden = !isTarget;
+        if (isTarget) {
+          void view.offsetWidth;
+          view.classList.add('is-entering');
+        }
+      });
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.dataset.page === targetPage);
+      });
+
+      if (targetPage !== 'peta-konsep') {
+        closeDrawer();
+      } else if (filterOption) {
+        applyFilter(filterOption);
+      }
+
+      if (!skipHistory && window.location.hash !== '#' + targetPage) {
+        history.pushState(null, '', '#' + targetPage);
+      }
+
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // Subtle click animation feedback for interactive buttons
+    document.querySelectorAll('.btn, .filter-btn, .drawer-close, .pager-link').forEach(el => {
+      el.addEventListener('click', () => {
+        el.classList.remove('is-tapped');
+        void el.offsetWidth;
+        el.classList.add('is-tapped');
+      });
+    });
+
+    document.querySelectorAll('[data-page].nav-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        showPage(link.dataset.page);
+      });
+    });
+
+    document.querySelectorAll('[data-go-page]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        showPage(el.dataset.goPage, el.dataset.goFilter || null);
+      });
+    });
+
+    window.addEventListener('hashchange', () => {
+      const h = window.location.hash.replace('#', '');
+      showPage(h || 'beranda', null, true);
+    });
+
+    // Initialize active page from URL hash
+    const initialHash = window.location.hash.replace('#', '');
+    showPage(VALID_PAGES.includes(initialHash) ? initialHash : 'beranda', null, true);
+
+    // Download SVG
+    document.getElementById('btn-download-svg').addEventListener('click', () => {
+      const clone = svg.cloneNode(true);
+      const cloneRoot = clone.getElementById('svg-root-g');
+      if (cloneRoot) cloneRoot.setAttribute('transform', 'translate(0 0) scale(1)');
+      clone.querySelectorAll('.dimmed, .selected').forEach(el => el.classList.remove('dimmed', 'selected'));
+      clone.setAttribute('width', '1860');
+      clone.setAttribute('height', '1300');
+      const bgRect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      bgRect.setAttribute('width', '1860');
+      bgRect.setAttribute('height', '1300');
+      bgRect.setAttribute('fill', '#F6F3EC');
+      clone.insertBefore(bgRect, clone.firstChild);
+      const styleEl = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+      styleEl.textContent = "text { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }";
+      clone.insertBefore(styleEl, clone.firstChild);
+      const data = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(clone);
+      const blob = new Blob([data], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'peta_konsep_kasus_dian.svg';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('File SVG peta konsep berhasil diunduh.');
+    });
+
+    // Print
+    document.getElementById('btn-print').addEventListener('click', () => {
+      resetFit();
+      window.print();
+    });
+  </script>
+</body>
+
+</html>
