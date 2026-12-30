@@ -2318,14 +2318,13 @@
           <div class="section-head">
             <div>
               <div class="kicker">Integrasi Tugas 1.D · Sintesis Lengkap Kasus Dian</div>
-              <h2>Gambar 5, Kerangka MAR &amp; MST</h2>
+              <h2>Kerangka MAR &amp; MST</h2>
             </div>
 
             <!-- BLOK 1: GAMBAR 5 INTERAKTIF (7 vs 7) -->
             <div class="sub-block" id="blok-gambar5">
               <div class="sub-block-head">
                 <div>
-                  <div class="kicker">Gambar 5 · Panduan 1.D</div>
                   <h3>Perbandingan Fixed Mindset vs Growth Mindset</h3>
                   <p>Tujuh ciri pola pikir tetap pada kasus Dian berhadapan langsung dengan tujuh respons pola pikir
                     bertumbuh.</p>
@@ -3431,6 +3430,50 @@
       }
     });
 
+    let animFrame = null;
+
+    function animateTransform(targetScale, targetTx, targetTy, duration = 420) {
+      if (animFrame) cancelAnimationFrame(animFrame);
+      const startScale = scale, startTx = tx, startTy = ty;
+      const startTime = performance.now();
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion) {
+        scale = targetScale; tx = targetTx; ty = targetTy;
+        applyTransform();
+        return;
+      }
+      function step(now) {
+        const t = Math.min(1, (now - startTime) / duration);
+        const ease = 1 - Math.pow(1 - t, 3);
+        scale = startScale + (targetScale - startScale) * ease;
+        tx = startTx + (targetTx - startTx) * ease;
+        ty = startTy + (targetTy - startTy) * ease;
+        applyTransform();
+        if (t < 1) {
+          animFrame = requestAnimationFrame(step);
+        } else {
+          animFrame = null;
+        }
+      }
+      animFrame = requestAnimationFrame(step);
+    }
+
+    const BRANCH_VIEW = {
+      all: { cx: 930, cy: 650, s: 1 },
+      fixed: { cx: 324, cy: 274, s: 2.1 },
+      growth: { cx: 1536, cy: 274, s: 2.1 },
+      mar: { cx: 324, cy: 812, s: 2.15 },
+      mst: { cx: 1536, cy: 812, s: 2.15 },
+      indo: { cx: 930, cy: 1050, s: 2.05 }
+    };
+
+    function focusBranch(filter) {
+      const v = BRANCH_VIEW[filter] || BRANCH_VIEW.all;
+      const targetTx = 930 - v.s * v.cx;
+      const targetTy = 650 - v.s * v.cy;
+      animateTransform(v.s, targetTx, targetTy);
+    }
+
     function applyFilter(filter) {
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.filter === filter);
@@ -3445,6 +3488,7 @@
         const show = filter === 'all' || gs.includes(filter);
         edge.classList.toggle('dimmed', !show);
       });
+      focusBranch(filter);
     }
 
     document.querySelectorAll('.filter-btn').forEach(btn => {
